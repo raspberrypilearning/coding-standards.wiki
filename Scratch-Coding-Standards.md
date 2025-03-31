@@ -20,7 +20,7 @@ change [cat score v] by (1)
 - **Scripts Arrangement:** Organise scripts logically, grouping related blocks together to enhance readability and debugging.
 - **Use of Comments:** Utilise Scratch's built-in comments on blocks when necessary, particularly in starter projects or instructions, to provide additional clarity.
 
-![scratch block with menu to add comment](images/add-comment.png)
+![scratch block with menu to add comment](https://github.com/raspberrypilearning/coding-standards/blob/master/images/add-comment.png)
 
 ```blocks3
 go to x:(0) y:(0) // move to middle of stage
@@ -64,7 +64,7 @@ set [player score v] to (0)
 - **Highlighting** Highlight text that refers to a block using the colour associated with that block. (e.g) `go to x:100 y:50`{:class="block3motion"}, `delete this clone`{:class="block3control"}
 - **Sprite identity** Include an image of the sprite that the script is attached to.
 
-![player one sprite](images/player_one.png)
+![player one sprite](https://github.com/raspberrypilearning/coding-standards/blob/master/images/player_one.png)
 ```blocks3
 when flag clicked
 go to x:(0) y:(0)
