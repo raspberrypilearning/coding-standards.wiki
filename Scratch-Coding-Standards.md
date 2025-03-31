@@ -1,11 +1,11 @@
 ### 1. Settings and Setup
 - Use the High Contrast Color Mode for improved readability.
 - Always give the project a name.
-![project name text entry](https://github.com/raspberrypilearning/coding-standardsimages/project-name.png)
+![project name text entry](https://github.com/raspberrypilearning/coding-standards/images/project-name.png)
 
 ### 2. Editor Terminology
 - Follow provided naming conventions for consistency.
-![labeled scratch editor](images/scratch-interface.png)
+![labeled scratch editor](https://github.com/raspberrypilearning/coding-standards/images/scratch-interface.png)
 
 ### 3. Naming Conventions
 - **Sprites and Backdrops:** Use descriptive names reflecting their role or appearance. Rename defaults like "sprite1" to "hero" or "player".
