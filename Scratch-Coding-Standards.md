@@ -1,5 +1,3 @@
-### Scratch Style Guide
-
 ### 1. Settings and Setup
 - Use the High Contrast Color Mode for improved readability.
 - Always give the project a name.
