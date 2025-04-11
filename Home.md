@@ -1,5 +1,5 @@
 ## Coding standards for RPF learning content
 
-[[Scratch|Scratch Coding Standards]]
+[[Scratch|03 Scratch coding standards]]
 
 [[Pseudocode|Pseudocode Coding Standards]]
