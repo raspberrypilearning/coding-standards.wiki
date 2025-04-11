@@ -1,3 +1,39 @@
+# 6.1 Naming conventions
+
+|  | Guidance | Example |
+|-- | -- | -- |
+|Namespace | Always AdaCodeSamples (PascalCase) |
+|Class | Concept name in PascalCase | BinarySearch |
+|Methods | Name should reflect the purpose of the method in PascalCase | BinarySearchRecursive |
+|Parameters | camelCase | totalPay |
+|Variables | camelCase | totalPay |
+|Constants | Constants should be declared const and use PascalCase | HourlyRate |
+|Strings | Must use double quotes | "Hello world"  | 
+|Characters | Must use single quotes | 'H'   |
+
+# 6.2 Spaces
+
+* Single space between closing parentheses and new curly brace
+* No space between function identifier and parameter list
+* Single space either side of operators
+* Single space after commas in arrays and lists
+* Two lines between functions (or methods)
+* Use white space (single line) within function if it helps readability
+
+# 6.3 Brackets
+
+* Open curly brace goes on the same line as preceding construct (method, if statement, loop, etc), with a space between closing parentheses and new curly brace
+* Closing brace goes on a new line
+
+# 6.4 Comments
+
+* Single line comment (//) above function with important information about the function
+* All comments: Space after "//", capital letter at start and no full stop
+
+# 6.5 String formatting
+
+Example: `Console.WriteLine($"The sum of 1 to {n} is: {result}");`
+
 # Exemplar code
 
 The following code is from our Ada Computer Science content page on the [binary search algorithm (recursive)](https://adacomputerscience.org/concepts/search_binary?topic=searching#algorithm_recursive), which includes a detailed explanation of the algorithm.
@@ -39,39 +75,7 @@ public static int BinarySearchRecursive(int[] items, int searchItem, int first, 
 }
 ```
 
-# Naming conventions
-
-|  | Guidance | Example |
-|-- | -- | -- |
-|Namespace | Always AdaCodeSamples (PascalCase) |
-|Class | Concept name in PascalCase | BinarySearch |
-|Methods | Name should reflect the purpose of the method in PascalCase | BinarySearchRecursive |
-|Parameters | camelCase | totalPay |
-|Variables | camelCase | totalPay |
-|Constants | Constants should be declared const and use PascalCase | HourlyRate |
-|Strings | Must use double quotes | "Hello world"  | 
-|Characters | Must use single quotes | 'H'   |
-
-# Spaces
-
-* Single space between closing parentheses and new curly brace
-* No space between function identifier and parameter list
-* Single space either side of operators
-* Single space after commas in arrays and lists
-* Two lines between functions (or methods)
-* Use white space (single line) within function if it helps readability
-
-# Brackets
-
-* Open curly brace goes on the same line as preceding construct (method, if statement, loop, etc), with a space between closing parentheses and new curly brace
-* Closing brace goes on a new line
-
-# Comments
-
-* Single line comment (//) above function with important information about the function
-* All comments: Space after "//", capital letter at start and no full stop
-
-# Main method
+## Main method
 
 * All C# examples use the `Main` method as their entry point. `Main` can be used for the whole program if the intended use is a basic programming construct. 
 
@@ -87,18 +91,14 @@ public static void Main()
 }
 ```
 
-# Comment above Main method
+## Comment above Main method
 
 `// The Main method is the entry point for all C# programs`
 
 * GitHub - this comment should **always** appear above the `Main` method.
 * Platform - this comment should **not** be included in the version on the platform. 
 
-# String formatting
-
-Example: `Console.WriteLine($"The sum of 1 to {n} is: {result}");`
-
-# Comment for top of GitHub file
+## Comment for top of GitHub file
 
 The very first lines of code should be the default comment below which explains how to run the C# program. This comment should appear before the first programming statement `using System;`.
 
