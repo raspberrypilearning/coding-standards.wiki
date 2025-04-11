@@ -2,4 +2,4 @@
 
 [[Scratch|03 Scratch coding standards]]
 
-[[Pseudocode|Pseudocode Coding Standards]]
+[[Pseudocode|04 Pseudocode coding standards]]
