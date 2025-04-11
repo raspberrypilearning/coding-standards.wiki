@@ -1,6 +1,44 @@
-# A. Ada Computer Science Github Repo
+# 5.1 Naming conventions
 
-## Repository
+
+|   | Guidance (mainly based on PEP8) | Example |
+-- | -- | --
+| Variables/Parameters | Names in lowercase with underscores | user_name |
+| Constants | Names in uppercase with underscores | LONDON_WEIGHTING |
+| Functions/Methods | Names in lowercase with underscores | calculate_pay |
+| Strings | Use double quotes |   |
+| Characters | n/a |   |
+| Classes | Class names are PascalCase | class UtilityVehicle |
+
+# 5.2 Spaces
+
+* Code blocks - use 4 spaces per indentation level
+* No space between function identifier and parameter list
+* No space on function calls between function identifier and arguments
+* Leave space on either side of operators
+* Leave space after commas in lists
+* Use white space (single line) if it helps readability
+* Two lines between functions (or methods)
+
+# 5.3 Comments
+
+* Single line docstring (triple quoted) with important information
+* In-line comments: 2 spaces before # and 1 after
+* All comments: Capital letter at start and no full stop
+
+# 5.4 String formatting
+
+Use f-strings, e.g.
+
+`print(f"The sum of 1 to {n} is {result}")`
+
+# 5.5 Import statements
+
+* Position import statements at the top of the module (below licence info)
+* If a single function is needed, use a specific import, e.g. from math import randint. Otherwise import whole module, e.g. import math (and then prefix all functions with the name of the module, e.g. math.randint.
+
+
+# Examples from Ada Computer Science
 
 The repository for the code samples on Ada Computer Science are located here:
 
@@ -17,9 +55,7 @@ For example, the path for the file `sum_to_n_iterative.py` is:
 
 `recursion/recursion-basics/python/sum_to_n_iteractive.py`
 
-# B. Ada CS Python coding standards
-
-# Exemplar code
+## Exemplar code
 
 The following code is from our Ada Computer Science content page on the [binary search algorithm (recursive)](https://adacomputerscience.org/concepts/search_binary?topic=searching#algorithm_recursive), which includes a detailed explanation of the algorithm.
 
@@ -57,46 +93,7 @@ def binary_search_recursive(items, search_item, first, last):
             return binary_search_recursive(items, search_item, first, last)
 ```
 
-# Naming conventions
-
-
-|   | Guidance (mainly based on PEP8) | Example |
--- | -- | --
-| Variables/Parameters | Names in lowercase with underscores | user_name |
-| Constants | Names in uppercase with underscores | LONDON_WEIGHTING |
-| Functions/Methods | Names in lowercase with underscores | calculate_pay |
-| Strings | Use double quotes |   |
-| Characters | n/a |   |
-| Classes | Class names are PascalCase | class UtilityVehicle |
-
-# Spaces
-
-* Code blocks - use 4 spaces per indentation level
-* No space between function identifier and parameter list
-* No space on function calls between function identifier and arguments
-* Leave space on either side of operators
-* Leave space after commas in lists
-* Use white space (single line) if it helps readability
-* Two lines between functions (or methods)
-
-# Comments
-
-* Single line docstring (triple quoted) with important information
-* In-line comments: 2 spaces before # and 1 after
-* All comments: Capital letter at start and no full stop
-
-# String formatting
-
-Use f-strings, e.g.
-
-`print(f"The sum of 1 to {n} is {result}")`
-
-# Import statements
-
-* Position import statements at the top of the module (below licence info)
-* If a single function is needed, use a specific import, e.g. from math import randint. Otherwise import whole module, e.g. import math (and then prefix all functions with the name of the module, e.g. math.randint.
-
-# Main function
+## Main function
 
 * On the platform do **not** use `if __name__ == "__main__":` (unless needed to meet a learning objective).
 * On GitHub, always use `if __name__ == "__main__":`. The statements that follow should call a function named `main` (or another sensibly named function) or occasionally provide initial code to be executed when a module is run.
@@ -110,7 +107,7 @@ if __name__ == "__main__":
     ### CODE TO RUN GOES HERE ###
 ```
 
-# Comment for top of GitHub file
+## Comment for top of GitHub file
 
 ```
 # Raspberry Pi Foundation
