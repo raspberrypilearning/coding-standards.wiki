@@ -1,10 +1,10 @@
 ## This has been taken from the Ada CS coding standards and likely needs updating
 
-## Process for agreeing changes 
+#1.1 Process for agreeing changes 
 
 All updates to standards should be agreed by the Senior Learning Team and recorded in the change history log below. If a proposed change will have a significant impact (i.e. it will necessitate existing code samples to be updated) it must be discussed and signed off at a team meeting. 
 
-## Change history log (this is from Ada CS, may want to remove)
+#1.2 Change history log (this is from Ada CS, may want to remove)
 
 | Date  | Change (most recent at top)  |
 |---|---|
