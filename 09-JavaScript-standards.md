@@ -1,3 +1,44 @@
+# 9.1 General rules
+
+In general or when in doubt, [follow StandardJS rules](https://standardjs.com/rules.html).
+
+# 9.2 Naming conventions
+
+|  | Guidance | Example |
+|-- | -- | -- |
+|Class | Concept name in PascalCase | BinarySearch |
+|Methods | Name should reflect the purpose of the method in camelCase | binarySearchRecursive |
+|Parameters | camelCase | totalPay |
+|Variables | camelCase | totalPay |
+|Constants | Constants should be declared `const` and use camelCase | camelCase |
+|Strings | Prefer single quotes | 'Hello world'  | 
+|Strings | Use double quotes to avoid escaping | "Bob's cake"  | 
+|Strings | Use backticks when using variables | \`The totalPay is ${totalPay}\`  | 
+
+# 9.3 Spaces
+
+* Two spaces for indentation
+* Single space between closing parentheses and new curly brace
+* Single space between function identifier and parameter list
+* Single space either side of operators
+* Single space after commas in arrays and lists
+* Two lines between functions (or methods)
+* Use white space (single line) within function if it helps readability
+
+# 9.4 Brackets
+
+* Open curly brace goes on the same line as preceding construct (method, if statement, loop, etc), with a space between closing parentheses and new curly brace
+* Closing brace goes on a new line
+
+# 9.5 Comments
+
+* Single line comment (`//`) above function with important information about the function
+* All comments: Space after "`//`", capital letter at start and no full stop
+
+# 9.6 String formatting
+
+Example: ```console.log(`The sum of 1 to ${n} is: ${result}`)```
+
 # Exemplar code
 
 The following code is from our Ada Computer Science content page on the [binary search algorithm (recursive)](https://adacomputerscience.org/concepts/search_binary?topic=searching#algorithm_recursive), which includes a detailed explanation of the algorithm.
@@ -35,48 +76,7 @@ function binarySearchRecursive (items, searchItem, first, last) {
   }
 }
 ```
-# General rules
-
-In general or when in doubt, [follow StandardJS rules](https://standardjs.com/rules.html).
-
-# Naming conventions
-
-|  | Guidance | Example |
-|-- | -- | -- |
-|Class | Concept name in PascalCase | BinarySearch |
-|Methods | Name should reflect the purpose of the method in camelCase | binarySearchRecursive |
-|Parameters | camelCase | totalPay |
-|Variables | camelCase | totalPay |
-|Constants | Constants should be declared `const` and use camelCase | camelCase |
-|Strings | Prefer single quotes | 'Hello world'  | 
-|Strings | Use double quotes to avoid escaping | "Bob's cake"  | 
-|Strings | Use backticks when using variables | \`The totalPay is ${totalPay}\`  | 
-
-# Spaces
-
-* Two spaces for indentation
-* Single space between closing parentheses and new curly brace
-* Single space between function identifier and parameter list
-* Single space either side of operators
-* Single space after commas in arrays and lists
-* Two lines between functions (or methods)
-* Use white space (single line) within function if it helps readability
-
-# Brackets
-
-* Open curly brace goes on the same line as preceding construct (method, if statement, loop, etc), with a space between closing parentheses and new curly brace
-* Closing brace goes on a new line
-
-# Comments
-
-* Single line comment (`//`) above function with important information about the function
-* All comments: Space after "`//`", capital letter at start and no full stop
-
-# String formatting
-
-Example: ```console.log(`The sum of 1 to ${n} is: ${result}`)```
-
-# Comment for top of GitHub file
+## Comment for top of GitHub file
 
 ```
 /*
@@ -86,7 +86,7 @@ Usage licensed under CC BY-NC-SA 4.0
 */
 ```
 
-# Calling the functions with test data (no main)
+## Calling the functions with test data (no main)
 
 Often the exemplar code in the GitHub repo contains extra code for calling the function(s) with test data. In JavaScript, it is not standard practice to include a `main()` function like it is in some other languages. Therefore, any calls to the function(s) for testing should be made just before the first function definition. For example:
 
