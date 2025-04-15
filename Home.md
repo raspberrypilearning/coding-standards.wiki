@@ -5,6 +5,7 @@ These standards outline what we (RPF learning team) consider best practice when 
 - These standards should be followed by all content writers across all our learning products
 - We should follow these standards in all code examples we write
 - In situations where following these standards is challenging, please discuss with #learning-team via slack.
+---
 
 [[Scratch|03 Scratch coding standards]]
 
@@ -14,11 +15,15 @@ These standards outline what we (RPF learning team) consider best practice when 
 
 [[C#| 06 C# coding standards]]
 
-[[VB| 07 Visual Basic coding standards]]
+[[Visual Basic (VB)| 07 Visual Basic coding standards]]
 
 [[Java| 08 Java coding standards]]
 
-[[JaveScript| 09 JavaScript standards]]
+[[JavaScript| 09 JavaScript standards]]
 
 [[SQL| 10 SQL standards]]
 
+---
+
+These standards were last reviewed in March 2025.
+To suggest additions / improvments please edit, commit changes and create a new branch & pull request
