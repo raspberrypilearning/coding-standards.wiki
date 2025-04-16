@@ -12,9 +12,7 @@
 - **Case:** Use lower case for all names. Separate words with spaces rather than underscores or capital letters.
 - **Variables and Lists:** Choose clear and descriptive names, such as "score" or "enemy list".
 
-
-<img src="https://github.com/raspberrypilearning/coding-standards/blob/master/images/change_variable.png" alt="changing variable 'cat score' by 1" width = 25%>
-
+![changing variable 'cat score' by 1](https://github.com/raspberrypilearning/coding-standards/blob/master/images/change_variable.png)
 
 # 3.4 Organisation of Code
 - **Scripts Arrangement:** Organise scripts logically, grouping related blocks together to enhance readability and debugging.
