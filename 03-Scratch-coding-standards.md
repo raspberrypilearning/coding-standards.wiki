@@ -1,4 +1,5 @@
 # 3.1 Settings and Setup
+- Always give the project a name.
 - Use the High Contrast Color Mode for improved readability.
 - Always give the project a name.
 ![project name text entry](https://github.com/raspberrypilearning/coding-standards/blob/master/images/project-name.png)
@@ -60,8 +61,26 @@
 
 ![A short program to move a sprite and display a message](https://github.com/raspberrypilearning/coding-standards/blob/master/images/instructional_style.png)
 
+
+
+
+
 - **Scratchblocks** Use [Scratchblocks](https://scratchblocks.github.io/#?style=scratch3&script=) to create PNG code blocks for online use or SVG code blocks for printed use. Save the code used for easy maintenance of the instructions. (Scratchblocks can be saved as a [URL](https://scratchblocks.github.io/#?style=scratch3&script=when%20flag%20clicked%0Ago%20to%20x%3A(0)%20y%3A(0)%0Aturn%20cw%20(15)%20degrees%0Asay%20%5Bhello%5D%0A))
 
 ```html
 https://scratchblocks.github.io/#?style=scratch3&script=when%20flag%20clicked%0Ago%20to%20x%3A(0)%20y%3A(0)%0Aturn%20cw%20(15)%20degrees%0Asay%20%5Bhello%5D%0A
 ```
+
+- Scratch palette for text highlighting
+
+| Block type | Colour |
+| ---------- | ------ |
+| motion | ![#80B5FF](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=63&height=14&text=%2380B5FF) |
+| looks | ![#CCB3FF](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23CCB3FF&textColor=%23000000&fontFamily=roboto&width=63&height=14&text=%23CCB3FF) |
+| sound | ![#E19DE1](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23E19DE1&textColor=%23000000&fontFamily=roboto&width=63&height=14&text=%23E19DE1) |
+| events | ![#FFD966](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFD966&textColor=%23000000&fontFamily=roboto&width=63&height=14&text=%23FFD966) |
+| control | ![#FFBE4C](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFBE4C&textColor=%23000000&fontFamily=roboto&width=63&height=14&text=%23FFBE4C) |
+| sensing | ![#85C4E0](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2385C4E0&textColor=%23000000&fontFamily=roboto&width=63&height=14&text=%2385C4E0) |
+| operators | ![#7ECE7E](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%237ECE7E&textColor=%23000000&fontFamily=roboto&width=63&height=14&text=%237ECE7E) |
+| variables | ![#FFA54C](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFA54C&textColor=%23000000&fontFamily=roboto&width=63&height=14&text=%23FFA54C) | 
+| myblocks | ![#FF99AA](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FF99AA&textColor=%23000000&fontFamily=roboto&width=63&height=14&text=%23FF99AA) |
