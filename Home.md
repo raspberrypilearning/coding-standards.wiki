@@ -7,6 +7,8 @@ These standards outline what we (RPF learning team) consider best practice when 
 - In situations where following these standards is challenging, please discuss with #learning-team via slack.
 ---
 
+[[General principles|02 General coding style]]
+
 [[Scratch|03 Scratch coding standards]]
 
 [[Pseudocode|04 Pseudocode coding standards]]
