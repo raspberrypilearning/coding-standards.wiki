@@ -7,23 +7,23 @@ These standards outline what we (RPF learning team) consider best practice when 
 - In situations where following these standards is challenging, please discuss with #learning-team via slack.
 ---
 
-[[General principles|02 General coding style]]
+- [[General principles|02 General coding style]]
 
-[[Scratch|03 Scratch coding standards]]
+- [[Scratch|03 Scratch coding standards]]
 
-[[Pseudocode|04 Pseudocode coding standards]]
+- [[Pseudocode|04 Pseudocode coding standards]]
 
-[[Python| 05 Python coding standards]]
+- [[Python| 05 Python coding standards]]
 
-[[C#| 06 C# coding standards]]
+- [[C#| 06 C# coding standards]]
 
-[[Visual Basic (VB)| 07 Visual Basic coding standards]]
+- [[Visual Basic (VB)| 07 Visual Basic coding standards]]
 
-[[Java| 08 Java coding standards]]
+- [[Java| 08 Java coding standards]]
 
-[[JavaScript| 09 JavaScript standards]]
+- [[JavaScript| 09 JavaScript standards]]
 
-[[SQL| 10 SQL standards]]
+- [[SQL| 10 SQL standards]]
 
 ---
 
