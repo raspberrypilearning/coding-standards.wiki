@@ -1,7 +1,6 @@
 # 3.1 Settings and Setup
 - Always give the project a name.
 - Use the High Contrast Color Mode for improved readability.
-- Always give the project a name.
 ![project name text entry](https://github.com/raspberrypilearning/coding-standards/blob/master/images/project-name.png)
 
 # 3.2 Editor Terminology
