@@ -43,6 +43,8 @@
 - **Sound Management:** Name sounds based on function (e.g., "jump sound", "background music"). Keep audio clips concise to maintain performance.
 - **Initialisation:** Always initialise ![size](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23CCB3FF&textColor=%23000000&fontFamily=roboto&width=28&height=14&text=size) using code blocks, rather than by using the user interface.
 
+![scratch block to set a sprite's size](https://github.com/raspberrypilearning/coding-standards/blob/master/images/set_size.png)
+
 # 3.9 Variables and Lists
 - **Scope:** Determine appropriate scope (sprite-specific or global) based on usage context. Use **global** scope as default unless sprite-specific is absolutely required.
 - **Initialisation:** Always initialise variables at the beginning of scripts to ensure they have defined initial values.
