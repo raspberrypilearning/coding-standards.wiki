@@ -38,7 +38,7 @@
   ![scratch block to set a sprite's y position](https://github.com/raspberrypilearning/coding-standards/blob/master/images/set_y.png)
   ![scratch block to set a sprite's direction](https://github.com/raspberrypilearning/coding-standards/blob/master/images/set_direction.png)
 
-- **Rotation Style:** Set rotation styles appropriately using code blocks (![don't rotate](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=84&height=14&text=don`t%20rotate),![left-right](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=70&height=14&text=left-right), or ![all around](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=70&height=14&text=all%20around)) for expected behaviour during motion.
+- **Rotation Style:** Set rotation styles appropriately using code blocks (![don't rotate](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=84&height=14&text=don%27t%20rotate),![left-right](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=70&height=14&text=left-right), or ![all around](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=70&height=14&text=all%20around)) for expected behaviour during motion.
 
   ![scratch block to set a sprite's rotation style](https://github.com/raspberrypilearning/coding-standards/blob/master/images/set_rotation.png)
 
