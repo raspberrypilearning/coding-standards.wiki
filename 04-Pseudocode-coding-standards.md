@@ -29,301 +29,83 @@ Cast to time | `STR_TO_TIME(string, format)` | `STR_TO_TIME("11:25:40", "HH:mm")
 
 ## Arithmetic operators
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:30%">Pseudocode</th>
-<th style="width:30%">Example</th>
-<th style="width:20%">Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Plus, minus, multiply, divide</td>
-<td><code>+, -, *, /</code></td>
-<td><code>3 * 4</code></td>
-<td></td>
-</tr>
-<tr>
-<td>Exponentiation</td>
-<td><code>**</code></td>
-<td><code>2 ** 3</code></td>
-<td>Result is 8</td>
-</tr>
-<tr>
-<td>Modulo (remainder)</td>
-<td><code>MOD</code></td>
-<td><code>7 MOD 2</code></td>
-<td>Result is 1</td>
-</tr>
-<tr>
-<td>Integer / floor division</td>
-<td><code>DIV</code></td>
-<td><code>7 DIV 2</code></td>
-<td>Result is 3</td>
-</tr>
-</tbody>
-</table>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Plus, minus, multiply, divide | `+, -, *, /` | `3 * 4` |  
+Exponentiation | `**` | `2 ** 3` | Result is 8
+Modulo (remainder) | `MOD` | `7 MOD 2` | Result is 1
+Integer / floor division | `DIV` | `7 DIV 2` | Result is 3
+
+
 
 ## Binary shift operators
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:30%">Pseudocode</th>
-<th style="width:30%">Example</th>
-<th style="width:20%">Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<tr>
-<td>Binary left shift</td>
-<td><code><<</code></td>
-<td><code>001 << 1</code></td>
-<td>Result is 010</td>
-</tr>
-<tr>
-<td>Binary right shift</td>
-<td><code>>></code></td>
-<td><code>110 >> 1</code></td>
-<td>Result is 011</td>
-</tr>
-</tbody>
-</table>
+
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Binary left shift | `<<` | `001 << 1` | Result is 010
+Binary right shift | `>>` | `110 >> 1` | Result is 011
 
 ## Comparison operators
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:30%">Pseudocode</th>
-<th style="width:30%">Example</th>
-<th style="width:20%">Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Equal to</td>
-<td><code>==</code></td>
-<td><code>score == 10</code></td>
-<td>If score is 5,<br>returns False</td>
-</tr>
-<tr>
-<td>Not equal to</td>
-<td><code>!=</code></td>
-<td><code>score != 6</code></td>
-<td>If score is 5,<br>returns True</td>
-</tr>
-<tr>
-<td>Greater than</td>
-<td><code>></code></td>
-<td><code>score > 7</code></td>
-<td>If score is 5,<br>returns False</td>
-</tr>
-<tr>
-<td>Greater than or equal to</td>
-<td><code>>=</code></td>
-<td><code>score >= 5</code></td>
-<td>If score is 5,<br>returns True</td>
-</tr>
-<tr>
-<td>Less than</td>
-<td><code><</code></td>
-<td><code>score < 9</code></td>
-<td>If score is 5,<br>returns True</td>
-</tr>
-<tr>
-<td>Less than or equal to</td>
-<td><code><=</code></td>
-<td><code>score <= 4</code></td>
-<td>If score is 5,<br>returns False</td>
-</tr>
-</tbody>
-</table>
+
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Equal to | `==` | `score == 10` | If score is 5,returns False
+Not equal to | `!=` | `score != 6` | If score is 5,returns True
+Greater than | `>` | `score > 7` | If score is 5,returns False
+Greater than or equal to | `>=` | `score >= 5` | If score is 5,returns True
+Less than | `<` | `score < 9` | If score is 5,returns True
+Less than or equal to | `<=` | `score <= 4` | If score is 5,returns False
 
 ## Logical operators
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:30%">Pseudocode</th>
-<th style="width:30%">Example</th>
-<th style="width:20%">Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>and</td>
-<td><code>AND</code></td>
-<td><code>score == 5 AND attempts < 5</code></td>
-<td>If score is 5 and attempts is 3,<br>returns True</td>
-</tr>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+and | `AND` | `score == 5 AND attempts < 5` | If `score` is 5 and `attempts` is 3,returns `True`
+or | `OR` | `score == 5 OR attempts < 5` | If `score` is 6 and `attempts` is 3,returns `True`
+not | `NOT` | `IF NOT already_guessed` | If `already_guessed` is `False`,returns `True`
 
-<tr>
-<td>or</td>
-<td><code>OR</code></td>
-<td><code>score == 5 OR attempts < 5</code></td>
-<td>If score is 6 and attempts is 3,<br>returns True</td>
-</tr>
 
-<tr>
-<td>not</td>
-<td><code>NOT</code></td>
-<td><code>IF NOT already_guessed</code></td>
-<td>If already_guessed is False,<br>returns True</td>
-</tr>
-</tbody>
-</table>
+
+
 
 # 4.4 Comments
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:40%">Pseudocode</th>
-<th style="width:40%">Example</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Single line comment</td>
-<td><code>//</code></td>
-<td><code>// This is a comment</code></td>
-</tr>
-<tr>
-<td>Multi line comment</td>
-<td><code>/* ... */</code></td>
-<td><code>/*<br>
-I need a long comment<br>
-that goes over several lines<br>
-*/</code></td>
-</tr>
-</tbody>
-</table>
+
+Concept / construct | Pseudocode | Example
+-- | -- | --
+Single line comment | `//` | `// This is a comment`
+Multi line comment | `/* ... */` | `/* I need a long comment that goes over several lines */`
 
 # 4.5 Input and output
 
-<table>
-<thead>
-<tr>
-  <th style="width:20%">Concept / construct</th>
-  <th style="width:30%">Pseudocode</th>
-  <th style="width:30%">Example</th>
-  <th style="width:20%">Notes</th>
-  </tr>
-</thead>
-<tbody>
-<tr>
-  <td>User input</td>
-  <td><code>INPUT(<em>prompt</em>)</code></td>
-  <td><code>user_age = INPUT("Enter your age")</code></td>
-  <td>Inputs are assumed to be received as strings</td>
-</tr>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+User input | `INPUT(prompt)` | `user_age = INPUT("Enter your age")` | Inputs are assumed to be received as strings
+Output | `PRINT(data to print)` | `PRINT(user_age)PRINT("Hello")` |  
+Concatenation within print string | `+` | `PRINT("Hello " + name)PRINT ("The total is: " + STR(total))` |  
 
-<tr>
-  <td>Output</td>
-  <td><code>PRINT(<em>data to print</em>)</code></td>
-  <td><code>PRINT(user_age)</code><br>
-  <code>PRINT("Hello")</code>
-  </td>
-  <td></td>
-</tr>
-<tr>
-  <td>Concatenation within print string</td>
-  <td><code>+<code></td>
-  <td><code>PRINT("Hello " + name)</code><br>
-  <code>PRINT ("The total is: " + STR(total))</code></td>
-  <td></td>
-</tr>
-
-</tbody>
-</table>
 
 # 4.6 Exception handling
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:40%">Pseudocode</th>
-<th style="width:40%">Example</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Exception handling</td>
-<td><code>TRY<br>
-     &nbsp; &nbsp;<em>statement block</em><br>
-CATCH (EXCEPTION)<br>
-     &nbsp; &nbsp;<em>statement block</em><br>
-FINALLY<br>
-     &nbsp; &nbsp;<em>statement block</em><br>
-ENDTRY</code></td>
-<td><code>TRY<br>
-     &nbsp; &nbsp;user_input = INPUT()<br>
-     &nbsp; &nbsp;number = INT(user_input)<br>
-CATCH (EXCEPTION)<br>
-     &nbsp; &nbsp;PRINT("You must enter a numeric value")<br>
-ENDTRY</code></td>
-</tr>
-</tbody>
-</table>
+
+construct | Pseudocode | Example
+-- | -- | --
+Exception handling | ```TRY         statement block CATCH (EXCEPTION)         statement block FINALLY         statement block ENDTRY``` | TRY         user_input = INPUT()         number = INT(user_input) CATCH (EXCEPTION)         PRINT("You must enter a numeric value") ENDTRY
+
+
 
 # 4.7 Selection
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:40%">Pseudocode</th>
-<th style="width:40%">Example</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>If – else if – else</td>
-<td><code>IF <em>condition</em> THEN<br>
-&nbsp; &nbsp;<em>statement block</em><br>
-ELSEIF <em>condition</em> THEN<br>
-&nbsp; &nbsp;<em>statement block</em><br>
-ELSE<br>
-&nbsp; &nbsp;<em>statement block</em><br>
-ENDIF</code></td>
-<td><code>IF answer == 5 THEN<br>
-&nbsp; &nbsp;PRINT("Correct!")<br>
-ELSEIF answer == 6 THEN<br>
-&nbsp; &nbsp;PRINT("Almost")<br>
-ELSE<br>
-&nbsp; &nbsp;PRINT("Incorrect!")<br>
-ENDIF</code></td>
-</tr>
-<tr>
-<td>Switch/case</td>
-<td><code>SWITCH <em>identifier</em><br>
-  CASE <em>value</em>:<br>
-     &nbsp; &nbsp;<em>statement block</em><br>
-  CASE <em>value</em>:<br>
-    &nbsp; &nbsp;<em>statement block</em><br>
-  DEFAULT:<br>
-     &nbsp; &nbsp;<em>statement block</em><br>
-ENDSWITCH</code></td>
-<td><code>SWITCH menu_choice<br>
-  CASE "1":<br>
-     &nbsp; &nbsp;PRINT("Menu 1")<br>
-  CASE "2":<br>
-     &nbsp; &nbsp;PRINT("Menu 2")<br>
-  DEFAULT:<br>
-     &nbsp; &nbsp;PRINT("Welcome")<br>
-ENDSWITCH</code></td>
-</tr>
-</body>
-</table>
+
+Concept / construct | Pseudocode | Example
+-- | -- | --
+If – else if – else | <pre>IF _condition_ THEN<br/>    _statement block_<br/>ELSEIF _condition_ THEN <br/>    _statement block_<br/>ELSE<br/>    _statement block_<br/>ENDIF</pre> | <pre>IF answer == 5 THEN<br/>    PRINT("Correct!")<br/>ELSEIF answer == 6 THEN<br/>    PRINT("Almost")<br/>ELSE<br/>    PRINT("Incorrect!")<br/>ENDIF</pre>
+Switch/case | <pre>SWITCH _identifier_<br/>   CASE value:<br/>        statement block<br/>   CASE value:<br/>        statement block<br/>   DEFAULT:<br/>        statement block<br/>ENDSWITCH </pre> | <pre>SWITCH menu_choice<br/>    CASE "1":<br/>        PRINT("Menu 1")<br/>   CASE "2":<br/>        PRINT("Menu 2")<br/>    DEFAULT:<br/>        PRINT("Welcome")<br/>ENDSWITCH</pre>
+
+
+
 
 # 4.8 Iteration
 
