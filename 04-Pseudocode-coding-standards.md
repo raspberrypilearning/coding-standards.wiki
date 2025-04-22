@@ -4,7 +4,7 @@
 | Constant            | Capitalised snake case `MY_CONSTANT`    | `BIRTH_YEAR`          |
 | Variable            | Lower_case snake case `my_variable`     | `user_name`           |
 | Global variable     | Denoted by capitalised `GLOBAL` keyword | `GLOBAL score`        |
-| Assignment operator | Single equals sign `=`                 | `user_name = "Biffo"` |
+| Assignment operator | Single equals sign `=`                  | `user_name = "Biffo"` |
 
 A variable is declared the first time a value is assigned. It assumes the data type of the value it is given. Variables declared inside a function or procedure are local to that subroutine.
 
@@ -66,12 +66,7 @@ and | `AND` | `score == 5 AND attempts < 5` | If `score` is 5 and `attempts` is 
 or | `OR` | `score == 5 OR attempts < 5` | If `score` is 6 and `attempts` is 3,returns `True`
 not | `NOT` | `IF NOT already_guessed` | If `already_guessed` is `False`,returns `True`
 
-
-
-
-
 # 4.4 Comments
-
 
 Concept / construct | Pseudocode | Example
 -- | -- | --
@@ -89,10 +84,9 @@ Concatenation within print string | `+` | `PRINT("Hello " + name)PRINT ("The tot
 
 # 4.6 Exception handling
 
-
 construct | Pseudocode | Example
 -- | -- | --
-Exception handling | ```TRY         statement block CATCH (EXCEPTION)         statement block FINALLY         statement block ENDTRY``` | TRY         user_input = INPUT()         number = INT(user_input) CATCH (EXCEPTION)         PRINT("You must enter a numeric value") ENDTRY
+Exception handling | <pre>TRY<br/>    _statement block_<br/>CATCH (EXCEPTION)<br/>    _statement block_<br/>FINALLY<br/>    _statement block_<br/>ENDTRY</pre> | <pre>TRY<br/>    user_input = INPUT()<br/>    number = INT(user_input)<br/>CATCH (EXCEPTION)<br/>    PRINT("You must enter a numeric value")<br/>ENDTRY</pre>
 
 
 
@@ -109,84 +103,15 @@ Switch/case | <pre>SWITCH _identifier_<br/>   CASE value:<br/>        statement 
 
 # 4.8 Iteration
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:30%">Pseudocode</th>
-<th style="width:30%">Example</th>
-<th style="width:20%">Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-	<td>Count controlled loop</td>
-	<td><code>FOR <em>var</em> = <em>value</em> TO <em>value</em> <br>
-    &nbsp; &nbsp;<em>statement block</em><br>
-	NEXT <em>var</em></code></td>
-	<td><code>FOR i = 1 TO 10 <br>
-    &nbsp; &nbsp;PRINT(i)<br>
-NEXT i</code></td>
-	<td>Prints 1–10 inclusive</td>
-</tr>
-<tr>
-	<td>Count controlled loop with step</td>
-	<td><code>FOR <em>var</em> = <em>value</em> TO <em>value</em> STEP <em>value</em><br>
-    &nbsp; &nbsp;<em>statement block</em><br>
-	NEXT <em>var</em></code></td>
-	<td><code>FOR i = 10 TO 30 STEP 5<br>
-    &nbsp; &nbsp;PRINT(i)<br>
-NEXT i</code></td>
-	<td>Prints 10, 15, 20, 25, 30</td>
-</tr>
-<tr>
-	<td>For each loop</td>
-	<td><code>FOREACH <em>var</em> IN <em>collection</em><br>
-    &nbsp; &nbsp;<em>statement block</em><br>
-	NEXT <em>var</em></code></td>
-	<td><code>FOREACH letter IN word<br>
-    &nbsp; &nbsp;PRINT(letter)<br>
-NEXT letter</code></td>
-	<td>word = "frog"<br>Prints<br>f<br>r<br>o<br>g</td>
-</tr>
-<tr>
-	<td>Condition controlled loop (While ...)</td>
-	<td><code>WHILE <em>condition</em><br>
-    &nbsp; &nbsp;<em>statement block</em><br>
-ENDWHILE</code></td>
-	<td><code>WHILE a < 5<br>
-   		&nbsp; &nbsp;a = a + 1<br>
-		ENDWHILE</code>
-    </td>
-	<td></td>
-</tr>
 
-
-<tr>
-	<td>Condition controlled loop (Do ... while)</td>
-	<td><code>DO <br>
-   	&nbsp; &nbsp;<em>statement block</em><br>
-	WHILE <em>condition</em></code>
-    </td>
-	<td><code>DO<br>
-    &nbsp; &nbsp;a = a + 1<br>
-	WHILE a < 10</code></td>
-	<td></td>
-</tr>
-
-<tr>
-	<td>Condition controlled loop (Repeat ... until)</td>
-	<td><code>REPEAT<br>
-   	&nbsp; &nbsp;<em>statement block</em><br>
-	UNTIL <em>condition</em><code></td>
-	<td><code>REPEAT<br>
-   	&nbsp; &nbsp;a = a + 1<br>
-	UNTIL a >= 10</code></td>
-	<td></td>
-</tr>
-</tbody>
-
-</table>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Count controlled loop | <pre>FOR _var_ = _value_ TO _value_<br/>    _statement block_<br/>NEXT _var_</pre> | <pre>FOR i = 1 TO 10<br/>    PRINT(i) NEXT i</pre> | Prints 1–10 inclusive
+Count controlled loop with step | <pre>FOR _var_ = _value_ TO _value_ STEP _value_<br/>    _statement block_<br/>NEXT _var_</pre> | <pre>FOR i = 10 TO 30 STEP 5<br/>    PRINT(i)<br/>NEXT i</pre> | Prints 10, 15, 20, 25, 30
+For each loop | <pre>FOREACH var IN collection<br/>        statement block<br/> 	NEXT var</pre> | <pre>FOREACH letter IN word<br/>    PRINT(letter)<br/>NEXT letter</pre> | word = "frog"<br/>Prints frog
+Condition controlled loop<br/> (While ...) | <pre>WHILE _condition_<br/>    _statement block_<br/>ENDWHILE</pre> | <pre>WHILE a < 5<br/>    a = a + 1<br/>ENDWHILE</pre> |  
+Condition controlled loop<br/> (Do ... while) | <pre>DO<br/>    _statement block_<br/>WHILE _condition_</pre> | <pre>DO<br/>    a = a + 1<br/>WHILE a < 10</pre> |  
+Condition controlled loop<br/> (Repeat ... until) | <pre>REPEAT<br/>    _statement block_<br/>UNTIL _condition_</pre> | <pre>REPEAT<br/>    a = a + 1<br/>UNTIL a >= 10</pre> |  
 
 # 4.9 String handling
 
