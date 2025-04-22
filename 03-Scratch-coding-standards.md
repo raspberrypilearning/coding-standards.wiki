@@ -38,7 +38,7 @@
   ![scratch block to set a sprite's y position](https://github.com/raspberrypilearning/coding-standards/blob/master/images/set_y.png)
   ![scratch block to set a sprite's direction](https://github.com/raspberrypilearning/coding-standards/blob/master/images/set_direction.png)
 
-- **Rotation Style:** Set rotation styles appropriately using code blocks (![don't rotate](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=84&height=14&text=don%27t%20rotate),![left-right](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=70&height=14&text=left-right), or ![all around](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=70&height=14&text=all%20around)) for expected behaviour during motion.
+- **Rotation Style:** Set rotation styles appropriately using code blocks (![don't rotate](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=85&height=14&text=don%27t%20rotate),![left-right](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=70&height=14&text=left-right), or ![all around](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=70&height=14&text=all%20around)) for expected behaviour during motion.
 
   ![scratch block to set a sprite's rotation style](https://github.com/raspberrypilearning/coding-standards/blob/master/images/set_rotation.png)
 
@@ -60,7 +60,7 @@
 - **Naming:** Name My Blocks descriptively, clearly indicating their function, such as "move to start position" or "check collision".
 
 # 3.11 Instructional style
-- **Highlighting** Highlight text that refers to a block using the colour associated with that block. (e.g) `![go to x:100 y:50](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=112&height=14&text=go%20to%20x%3A100%20y%3A50), ![delete this clone](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFBE4C&textColor=%23000000&fontFamily=roboto&width=119&height=14&text=delete%20this%20clone)
+- **Highlighting** Highlight text that refers to a block using the colour associated with that block. (e.g) ![go to x:100 y:50](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=112&height=14&text=go%20to%20x%3A100%20y%3A50), ![delete this clone](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFBE4C&textColor=%23000000&fontFamily=roboto&width=119&height=14&text=delete%20this%20clone)
 - **Sprite identity** Include an image of the sprite that the script is attached to.
 
   ![player one sprite](https://github.com/raspberrypilearning/coding-standards/blob/master/images/player_one.png)
