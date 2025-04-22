@@ -1,109 +1,29 @@
 # 4.1 Variables, constants, and assignment
-<table>
-<thead>
-  <tr>
-    <th style="width:20%">Concept / construct</th>
-    <th style="width:40%">Pseudocode</th>
-    <th style="width:40%">Example</th>
-  </tr>
- </thead>
- <tbody>
-  <tr>
-    <td>Constant</td>
-    <td><code>MY_CONSTANT</code></td>
-    <td><code>BIRTH_YEAR</code></td>
-  </tr>
-  <tr>
-    <td>Variable</td>
-    <td><code>my_variable</code></td>
-    <td><code>user_name</code></td>
-  </tr>
-  <tr>
-    <td>Global variable</td>
-    <td><code>GLOBAL my_variable</code></td>
-    <td><code>GLOBAL score</code></td>
-  </tr>
-  <tr>
-    <td>Assignment operator</td>
-    <td><code>=</code></td>
-    <td><code>user_name = "Biffo"</code></td>
-  </tr>
-</tbody>
-</table>
-
+| Concept / construct | Pseudocode                              | Example               |
+|---------------------|-----------------------------------------|-----------------------|
+| Constant            | Capitalised snake case `MY_CONSTANT`    | `BIRTH_YEAR`          |
+| Variable            | Lower_case snake case `my_variable`     | `user_name`           |
+| Global variable     | Denoted by capitalised `GLOBAL` keyword | `GLOBAL score`        |
+| Assignment operator | Single equals sign `=`                 | `user_name = "Biffo"` |
 
 A variable is declared the first time a value is assigned. It assumes the data type of the value it is given. Variables declared inside a function or procedure are local to that subroutine.
 
 # 4.2 Data types and casting
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:40%">Pseudocode</th>
-<th style="width:40%">Example</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>String</td>
-<td>Double quotes</td>
-<td><code>user_name = "Bobi"</td>
-</tr>
-<tr>
-<td>Integer</td>
-<td>Whole number, positive or negative</td>
-<td><code>score = 230</td>
-</tr>
-<tr>
-<td>Float</td>
-<td>Real number, positive or negative</td>
-<td><code>temperature = -23.4</td>
-</tr>
-<tr>
-<td>Datetime</td>
-<td>Represents dates and times</td>
-<td><code>midnight = STR_TO_TIME("00:00", "HH:mm")</td>
-</tr>
-<tr>
-<td>Boolean values</td>
-<td><code>True, False</code></td>
-<td><code>found = False</code></td>
-</tr>
-<tr>
-<td>Null values</td>
-<td><code>Null</code></td>
-<td><code>this_node.next = Null</code></td>
-</tr>
-<tr>
-<td>Cast to string</td>
-<td><code>STR()</code></td>
-<td><code>STR(age)</code></td>
-</tr>
-<tr>
-<td>Cast to integer</td>
-<td><code>INT()</code></td>
-<td><code>INT("5")</code></td>
-</tr>
-<tr>
-<td>Cast to float</td>
-<td><code>FLOAT()</code></td>
-<td><code>FLOAT("5.2")</code></td>
-</tr>
-<tr>
-<td>Cast to date</td>
-<td><code>STR_TO_DATE(<i>string</i>, <i>format</i>)</code></td>
-<td><code>STR_TO_DATE("1/1/2022", "dd MMM yyyy")</code><br>
-Formats date as: <code>01 Jan 2022</code></td>
-</tr>
-<tr>
-<td>Cast to time</td>
-<td><code>STR_TO_TIME(<i>string</i>, <i>format</i>)</code></td>
-<td><code>STR_TO_TIME("11:25:40", "HH:mm")</code><br>
-Formats time as: <code>11:25</code></td>
-</tr>
-</tbody>
-</table>
+
+Concept / construct | Pseudocode | Example
+-- | -- | --
+String | Double quotes | `user_name = "Bobi"`
+Integer | Whole number, positive or negative | `score = 230`
+Float | Real number, positive or negative | `temperature = -23.4`
+Datetime | Represents dates and times | `midnight = STR_TO_TIME("00:00", "HH:mm")`
+Boolean values | `True, False` | `found = False`
+Null values | `Null` | `this_node.next = Null`
+Cast to string | `STR()` | `STR(age)`
+Cast to integer | `INT()` | `INT("5")`
+Cast to float | `FLOAT()` | `FLOAT("5.2")`
+Cast to date | `STR_TO_DATE(string, format)` | `STR_TO_DATE("1/1/2022", "dd MMM yyyy")` Formats date as: `01 Jan 2022`
+Cast to time | `STR_TO_TIME(string, format)` | `STR_TO_TIME("11:25:40", "HH:mm")` Formats time as: `11:25`
 
 # 4.3 Operators
 
