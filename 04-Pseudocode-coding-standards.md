@@ -108,7 +108,7 @@ Concept / construct | Pseudocode | Example | Notes
 -- | -- | -- | --
 Count controlled loop | <pre>FOR _var_ = _value_ TO _value_<br/>    _statement block_<br/>NEXT _var_</pre> | <pre>FOR i = 1 TO 10<br/>    PRINT(i) NEXT i</pre> | Prints 1–10 inclusive
 Count controlled loop with step | <pre>FOR _var_ = _value_ TO _value_ STEP _value_<br/>    _statement block_<br/>NEXT _var_</pre> | <pre>FOR i = 10 TO 30 STEP 5<br/>    PRINT(i)<br/>NEXT i</pre> | Prints 10, 15, 20, 25, 30
-For each loop | <pre>FOREACH var IN collection<br/>        statement block<br/> 	NEXT var</pre> | <pre>FOREACH letter IN word<br/>    PRINT(letter)<br/>NEXT letter</pre> | word = "frog"<br/>Prints f<br/>r<br/>o<br/>g
+For each loop | <pre>FOREACH var IN collection<br/>        statement block<br/> 	NEXT var</pre> | <pre>FOREACH letter IN word<br/>    PRINT(letter)<br/>NEXT letter</pre> | word = "frog"<br/>Prints <br/>f<br/>r<br/>o<br/>g
 Condition controlled loop<br/> (While ...) | <pre>WHILE _condition_<br/>    _statement block_<br/>ENDWHILE</pre> | <pre>WHILE a < 5<br/>    a = a + 1<br/>ENDWHILE</pre> |  
 Condition controlled loop<br/> (Do ... while) | <pre>DO<br/>    _statement block_<br/>WHILE _condition_</pre> | <pre>DO<br/>    a = a + 1<br/>WHILE a < 10</pre> |  
 Condition controlled loop<br/> (Repeat ... until) | <pre>REPEAT<br/>    _statement block_<br/>UNTIL _condition_</pre> | <pre>REPEAT<br/>    a = a + 1<br/>UNTIL a >= 10</pre> |  
@@ -232,7 +232,7 @@ Calling constructor of superclass | <pre>PUBLIC PROCEDURE _ClassName_(_parameter
 Concept / construct | Pseudocode | Example | Notes
 -- | -- | -- | --
 Char to ASCII | <pre>ASC(_char_)</pre> | `ASC("A")` | Returns 65
-ASCII to char | <pre>CHR(_ascii_code_)</pre> | 'CHR(101)' | Returns "e"
+ASCII to char | <pre>CHR(_ascii_code_)</pre> | `CHR(101)` | Returns "e"
 
 
 ## Random numbers
