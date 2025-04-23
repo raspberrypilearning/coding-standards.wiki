@@ -108,12 +108,30 @@ Concept / construct | Pseudocode | Example | Notes
 -- | -- | -- | --
 Count controlled loop | <pre>FOR _var_ = _value_ TO _value_<br/>    _statement block_<br/>NEXT _var_</pre> | <pre>FOR i = 1 TO 10<br/>    PRINT(i) NEXT i</pre> | Prints 1–10 inclusive
 Count controlled loop with step | <pre>FOR _var_ = _value_ TO _value_ STEP _value_<br/>    _statement block_<br/>NEXT _var_</pre> | <pre>FOR i = 10 TO 30 STEP 5<br/>    PRINT(i)<br/>NEXT i</pre> | Prints 10, 15, 20, 25, 30
-For each loop | <pre>FOREACH var IN collection<br/>        statement block<br/> 	NEXT var</pre> | <pre>FOREACH letter IN word<br/>    PRINT(letter)<br/>NEXT letter</pre> | word = "frog"<br/>Prints frog
+For each loop | <pre>FOREACH var IN collection<br/>        statement block<br/> 	NEXT var</pre> | <pre>FOREACH letter IN word<br/>    PRINT(letter)<br/>NEXT letter</pre> | word = "frog"<br/>Prints f<br/>r<br/>o<br/>g
 Condition controlled loop<br/> (While ...) | <pre>WHILE _condition_<br/>    _statement block_<br/>ENDWHILE</pre> | <pre>WHILE a < 5<br/>    a = a + 1<br/>ENDWHILE</pre> |  
 Condition controlled loop<br/> (Do ... while) | <pre>DO<br/>    _statement block_<br/>WHILE _condition_</pre> | <pre>DO<br/>    a = a + 1<br/>WHILE a < 10</pre> |  
 Condition controlled loop<br/> (Repeat ... until) | <pre>REPEAT<br/>    _statement block_<br/>UNTIL _condition_</pre> | <pre>REPEAT<br/>    a = a + 1<br/>UNTIL a >= 10</pre> |  
 
 # 4.9 String handling
+
+
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Length of string | LEN(string) | LEN("apple") | Returns 5
+Convert string to upper case | UPPER(string) | UPPER("apple") | Returns "APPLE"
+Convert string to lower case | LOWER(string) | LOWER("APPLE") | Returns "apple"
+Split a string into an array based on a given separator value | SPLIT(string, character) | SPLIT("Artist,Title,Duration", ",") | Returns ["Artist", "Title", "Duration"]
+Returns a substring containing a specified number of characters from the original string | MID(string, startIndex, numberOfCharacters) | my_string = "My apple pie"              MID(my_string, 3, 5) | Returns "apple"
+Returns the left characters from a string | LEFT(string, numberOfCharacters) | my_string = "My apple pie"             LEFT(my_string, 2) | Returns "My"
+Returns the right characters from a string | RIGHT(string, numberOfCharacters) | my_string = "My apple pie"             RIGHT(my_string, 3) | Returns "pie"
+Index of a character in a string | INDEXOF(string, character) | word = "apple" INDEXOF(word, "p") | Returns the first occurrence of the specified value, in this case 1.
+Get the character at a specified location | identifier[index] | word = "apple"word[0] | Returns "a"
+Strip characters from the start and end of a string | STRIP(string)STRIP(string,chars) | STRIP("  Computer Science  ")STRIP("Mr Burrows MSc",   "Mr Sc") | Returns "Computer Science"Returns "Burrows"
+Test for a sequence of characters in a string | CONTAINS(string, substring) | CONTAINS("Computer", "omp") | Returns True
+String concatenation | + | size = "big"   my_string = "I am a " + size + " string" |  
+
+<br class="Apple-interchange-newline">
 
 <table>
 <thead>
