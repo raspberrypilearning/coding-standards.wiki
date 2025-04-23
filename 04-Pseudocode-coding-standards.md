@@ -118,210 +118,34 @@ Condition controlled loop<br/> (Repeat ... until) | <pre>REPEAT<br/>    _stateme
 
 Concept / construct | Pseudocode | Example | Notes
 -- | -- | -- | --
-Length of string | LEN(string) | LEN("apple") | Returns 5
-Convert string to upper case | UPPER(string) | UPPER("apple") | Returns "APPLE"
-Convert string to lower case | LOWER(string) | LOWER("APPLE") | Returns "apple"
-Split a string into an array based on a given separator value | SPLIT(string, character) | SPLIT("Artist,Title,Duration", ",") | Returns ["Artist", "Title", "Duration"]
-Returns a substring containing a specified number of characters from the original string | MID(string, startIndex, numberOfCharacters) | my_string = "My apple pie"              MID(my_string, 3, 5) | Returns "apple"
-Returns the left characters from a string | LEFT(string, numberOfCharacters) | my_string = "My apple pie"             LEFT(my_string, 2) | Returns "My"
-Returns the right characters from a string | RIGHT(string, numberOfCharacters) | my_string = "My apple pie"             RIGHT(my_string, 3) | Returns "pie"
-Index of a character in a string | INDEXOF(string, character) | word = "apple" INDEXOF(word, "p") | Returns the first occurrence of the specified value, in this case 1.
-Get the character at a specified location | identifier[index] | word = "apple"word[0] | Returns "a"
-Strip characters from the start and end of a string | STRIP(string)STRIP(string,chars) | STRIP("  Computer Science  ")STRIP("Mr Burrows MSc",   "Mr Sc") | Returns "Computer Science"Returns "Burrows"
-Test for a sequence of characters in a string | CONTAINS(string, substring) | CONTAINS("Computer", "omp") | Returns True
-String concatenation | + | size = "big"   my_string = "I am a " + size + " string" |  
-
-<br class="Apple-interchange-newline">
-
-<table>
-<thead>
-<tr>
-  <th style="width:20%">Concept / construct</th>
-  <th style="width:30%">Pseudocode</th>
-  <th style="width:30%">Example</th>
-  <th style="width:20%">Notes</th>
-  </tr>
-</thead>
-
-<tbody>
-<tr>
-  <td>Length of string</td>
-  <td><code>LEN(<em>string</em>)</code></td>
-  <td><code>LEN("apple")</code></td>
-  <td>Returns 5</td>
-</tr>
-
-<tr>
-  <td>Convert string to upper case</td>
-  <td><code>UPPER(<em>string</em>)</code></td>
-  <td><code>UPPER("apple")</code></td>
-  <td>Returns "APPLE"</td>
-</tr>
-
-<tr>
-  <td>Convert string to lower case</td>
-  <td><code>LOWER(<em>string</em>)</code></td>
-  <td><code>LOWER("APPLE")</code></td>
-  <td>Returns "apple"</td>
-</tr>
-
-
-<tr>
-  <td>Split a string into an array based on a given separator value</td>
-  <td><code>SPLIT(<em>string</em>, <em>character</em>)</code></td>
-  <td><code>SPLIT("Artist,Title,Duration", ",")</code></td>
-  <td>Returns ["Artist", "Title", "Duration"]</td>
-</tr>
-<tr>
-  <td>Returns a substring containing a specified number of characters from the original string</td>
-  <td><code>MID(<em>string, startIndex, numberOfCharacters</em>)</code></td>
-  <td><code>my_string = "My apple pie"<br>
-             MID(my_string, 3, 5)</code></td>
-  <td>Returns "apple"</td>
-</tr>
-<tr>
-  <td>Returns the left characters from a string</td>
-  <td><code>LEFT(<em>string, numberOfCharacters</em>)</code></td>
-  <td><code>my_string = "My apple pie"<br>
-            LEFT(my_string, 2)</code></td>
-  <td>Returns "My"</td></td>
-</tr>
-<tr>
-  <td>Returns the right characters from a string</td>
-  <td><code>RIGHT(<em>string, numberOfCharacters</em>)</code></td>
-  <td><code>my_string = "My apple pie"<br>
-            RIGHT(my_string, 3)</code></td>
-  <td>Returns "pie"</td>
-</tr>
-
-<tr>
-  <td>Index of a character in a string</td>
-  <td><code>INDEXOF(<em>string, character</em>)</code></td>
-  <td><code>word = "apple"<br>
-INDEXOF(word, "p")</code></td>
-  <td>Returns the first occurrence of the specified value, in this case 1.</td>
-</tr>
-
-<tr>
-  <td>Get the character at a specified location</td>
-  <td><code><em>identifier</em>[<em>index</em>]</code></td>
-  <td><code>word = "apple"<br>word[0]</code></td>
-  <td>Returns "a"</td>
-</tr>
-
-<tr>
-  <td>Strip characters from the start and end of a string</td>
-  <td><code>STRIP(<em>string</em>)</code><br>
-  <br>
-  <code>STRIP(<em>string,chars</em>)</code></td>
-  
-  <td><code>STRIP("  Computer Science  ")</code><br>
-  <br>
-  <code>STRIP("Mr Burrows MSc",<br>
-  "Mr Sc")</code></td>
-  <td>Returns "Computer Science"<br>
-  <br>
-  Returns "Burrows"<br></td>
-</tr>
-
-<tr>
-  <td>Test for a sequence of characters in a string</td>
-  <td><code>CONTAINS(<em>string, substring</em>)</code></td>
-  <td><code>CONTAINS("Computer", "omp")<br></code></td>
-  <td>Returns True</td>
-</tr>
-
-<tr>
-  <td>String concatenation</td>
-  <td><code>+</code></td>
-  <td><code>size = "big"<br>
-  my_string = "I am a " + size + " string"</code></td>
-  <td></td>
-</tr>
-</tbody>
-</table>
+Length of string | `LEN(string)` | `LEN("apple")` | Returns 5
+Convert string to upper case | `UPPER(string)` | `UPPER("apple")` | Returns "APPLE"
+Convert string to lower case | `LOWER(string)` | `LOWER("APPLE")` | Returns "apple"
+Split a string into an array based on a given separator | `SPLIT(string, character)` | `SPLIT("Artist,Title,Duration", ",")` | Returns ["Artist", "Title", "Duration"]
+Return a substring from the original string | `MID(string, startIndex, numberOfCharacters)` | `my_string = "My apple pie" MID(my_string, 3, 5)` | Returns "apple"
+Return the left characters from a string | `LEFT(string, numberOfCharacters)` | `my_string = "My apple pie" LEFT(my_string, 2)` | Returns "My"
+Return the right characters from a string | `RIGHT(string, numberOfCharacters)` | `my_string = "My apple pie" RIGHT(my_string, 3)` | Returns "pie"
+Index of a character in a string | `INDEXOF(string, character)` | `word = "apple" INDEXOF(word, "p")` | Returns the first occurrence of the specified value, in this case 1.
+Get the character at a specified location | `identifier[index]` | `word = "apple"word[0]` | Returns "a"
+Strip characters from the start and end of a string | `STRIP(string)STRIP(string,chars)` | `STRIP("  Computer Science  ")`<br/>`STRIP("Mr Burrows MSc", "Mr Sc")` | Returns "Computer Science"Returns "Burrows"
+Test for a sequence of characters in a string | `CONTAINS(string, substring)` | `CONTAINS("Computer", "omp")` | Returns True
+String concatenation | `+` | <pre>size = "big"<br/>my_string = "I am a " + size + " string"</pre> |  
 
 # 4.10 File handling
 
-<table>
-<thead>
-<tr>
-  <th style="width:20%">Concept / construct</th>
-  <th style="width:30%">Pseudocode</th>
-  <th style="width:30%">Example</th>
-  <th style="width:20%">Notes</th>
-  </tr>
-</thead>
-<tbody>
-<tr>
-  <td>Create a file</td>
-  <td><code>CREATE_FILE(<em>filename</em>)</code></td>
-  <td><code>CREATE_FILE("example.txt")</code></td>
-  <td></td>
-</tr>
-<tr>
-  <td>Open file for reading</td>
-  <td><code><em>identifier</em> = OPEN_READ(<em>filename</em>)</code></td>
-  <td><code>my_file = OPEN_READ("example.txt")</code></td>
-  <td>Function returns a file handle</td>
-</tr>
-<tr>
-  <td>Open file for writing (overwrite)</td>
-  <td><code><em>identifier</em> = OPEN_WRITE(<em>filename</em>)</code></td>
-  <td><code>my_file = OPEN_WRITE("notes.txt")</code></td>
-  <td>Function returns a file handle</td>
-</tr>
 
-<tr>
-  <td>Open file for writing (append)</td>
-  <td><code><em>identifier</em> = OPEN_APPEND(<em>filename</em>)</code></td>
-  <td><code>my_file = OPEN_APPEND("notes.txt")</code></td>
-  <td>Function returns a file handle</td>
-</tr>
-
-<tr>
-  <td>Read a line from a file</td>
-  <td><code><em>identifier</em> = <em>file_handle</em>.READ_LINE()</code></td>
-  <td><code>data_line = my_file.READ_LINE()</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Read all lines from a file</td>
-  <td><code><em>identifier</em> = <em>file_handle</em>.READ_ALL()</code></td>
-  <td><code>data_lines = my_file.READ_ALL()</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Write single line to a file</td>
-  <td><code><em>file_handle</em>.WRITE_LINE(<em>string</em>)</code></td>
-  <td><code>my_file.WRITE_LINE(data_line)</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Write multiple lines to a file</td>
-  <td><code><em>file_handle</em>.WRITE_ALL(<em>data</em>)</code></td>
-  <td><code>my_file.WRITE_ALL(data_lines)</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Close a file</td>
-  <td><code><em>file_handle</em>.CLOSE()</code></td>
-  <td><code>my_file.CLOSE()</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Detect EOF</td>
-  <td><code><em>file_handle</em>.END_OF_FILE()</code></td>
-  <td><code>my_file.END_OF_FILE()</code></td>
-  <td>Returns Boolean</td>
-</tr>
-</tbody>
-</table>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Create a file | <pre>CREATE_FILE(_filename_)</pre> | <pre>CREATE_FILE("example.txt")</pre> |  
+Open file for reading | <pre>identifier = OPEN_READ(_filename_)</pre> | <pre>my_file = OPEN_READ("example.txt")</pre> | Function returns a file handle
+Open file for writing (overwrite) | <pre>_identifier_ = OPEN_WRITE(_filename_)</pre> | <pre>my_file = OPEN_WRITE("notes.txt")</pre> | Function returns a file handle
+Open file for writing (append) | <pre>_identifier_ = OPEN_APPEND(_filename_)</pre> | <pre>my_file = OPEN_APPEND("notes.txt")</pre> | Function returns a file handle
+Read a line from a file | <pre>_identifier_ = file_handle.READ_LINE()</pre> | <pre>data_line = my_file.READ_LINE()</pre> |
+Read all lines from a file | <pre>_identifier_ = file_handle.READ_ALL()</pre> | <pre>data_lines = my_file.READ_ALL()</pre> |
+Write single line to a file | <pre>file_handle.WRITE_LINE(_string_)</pre> | <pre>my_file.WRITE_LINE(data_line)</pre> |  
+Write multiple lines to a file | <pre>file_handle.WRITE_ALL(_data_)</pre> | <pre>my_file.WRITE_ALL(data_lines)</pre> |  
+Close a file | <pre>file_handle.CLOSE()</pre> | <pre>my_file.CLOSE()</pre> |  
+Detect EOF | <pre>file_handle.END_OF_FILE()</pre> | <pre>my_file.END_OF_FILE()</pre> | Returns Boolean
 
 # 4.11 Subroutines
 
