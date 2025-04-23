@@ -159,326 +159,55 @@ Explicitly passing parameters by value / by reference | <pre>PROCEDURE identifie
 
 # 4.12 Arrays
 
-<table>
-<thead>
-<tr>
-  <th style="width:20%">Concept / construct</th>
-  <th style="width:30%">Pseudocode</th>
-  <th style="width:30%">Example</th>
-  <th style="width:20%">Notes</th>
-  </tr>
-</thead>
-<tbody>
-<tr>
-  <td>Declaration without initialisation</td>
-  <td><code>ARRAY <em>identifier</em>[<em>size</em>]<br><br>
-ARRAY <em>identifier</em>[<em>size</em>,<em>size</em>]</code></td>
-  <td><code>ARRAY animals[2]<br><br>
-ARRAY board[3,2]</code></td>
-  <td>For arrays with more dimensions (e.g. a 3D array), continue with the same syntax pattern.</td>
-</tr>
-
-<tr>
-  <td>Declaration with initialisation</td>
-  <td><code>ARRAY <em>identifier</em> = [<em>item1</em>,<em>item2</em>]<br><br>
-ARRAY <em>identifier</em> = [<br>
-&nbsp;&nbsp;[<em>item1</em>,<em>item2</em>],<br>
-&nbsp;&nbsp;[<em>item3</em>,<em>item4</em>],<br>
-&nbsp;&nbsp;[<em>item5</em>,<em>item6</em>]<br>
-]</code></td>
-  <td><code>ARRAY animals = ["Dog","Cow"]<br><br>
-ARRAY board = [<br>
-&nbsp;&nbsp;["a","b"], <br>
-&nbsp;&nbsp;["c","d"],<br>
-&nbsp;&nbsp;["e","f"]<br>
-]</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Access an item</td>
-  <td><code><em>identifier</em>[<em>index</em>]<br><br>
-<em>identifier</em>[<em>index</em>,<em>index</em>]</code></td>
-  <td><code>animals[0]<br><br>
-board[0,1]</code></td>
-  <td>Arrays are zero indexed.</td>
-</tr>
-
-<tr>
-  <td>Update an element</td>
-  <td><code><em>identifier</em>[<em>index</em>] = <em>item</em><br><br>
-<em>identifier</em>[<em>index</em>,<em>index</em>] = <em>item</em></code></td>
-  <td><code>animals[0] = "Sheep"<br><br>
-board[0,1] = "pawn"</code></td>
-<td></td>
-</tr>
-
-<tr>
-  <td>Length of an array</td>
-  <td><code>LEN(<em>identifier</em>)</code></td>
-  <td><code>LEN(animals)</code></td>
-<td>Returns the total number of slots in the array.</td>
-</tr>
-
-<tr>
-  <td>Check for a value in an array</td>
-  <td><code><em>identifier</em>.CONTAINS(<em>value</em>)</code></td>
-  <td>
-    <code>animals = ["Dog","Cow"]<br><br>
-    animals.CONTAINS("Cow")</code>
-  </td>
-<td>This would return <code>True</code></td>
-</tr>
-
-<tr>
-  <td>Remove a value at a given index</td>
-  <td><code><em>identifier</em>.REMOVE(<em>index</em>)</code></td>
-  <td>
-    <code>animals = ["Dog","Cow"]<br><br>
-    animals.REMOVE(0)</code>
-  </td>
-  <td>The array would be:<br>
-    <code>["","Cow"]</code></td>
-</tr>
-</tbody>
-</table>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Declaration without initialisation | <pre>ARRAY identifier[size]<br/>ARRAY identifier[size,size]</pre> | <pre>ARRAY animals[2]<br/>ARRAY board[3,2]</pre> | For arrays with more dimensions (e.g. a 3D array), continue with the same syntax pattern.
+Declaration with initialisation | <pre>ARRAY identifier = [item1,item2]<br/>ARRAY identifier = [<br/>    [item1,item2],<br/>    [item3,item4],<br/>    [item5,item6]<br/>]</pre> | <pre>ARRAY animals = ["Dog","Cow"]<br/>ARRAY board = [<br/>    ["a","b"],<br/>    ["c","d"],<br/>    ["e","f"]<br/>]</pre> |  
+Access an item | <pre>identifier[index]<br/>identifier[index,index]</pre> | <pre>animals[0]<br/>board[0,1]</pre> | Arrays are zero indexed.
+Update an element | <pre>identifier[index] = item<br/>identifier[index,index] = item</pre> | <pre>animals[0] = "Sheep"<br/>board[0,1] = "pawn"</pre> |  
+Length of an array | <pre>LEN(identifier)</pre> | <pre>LEN(animals)</pre> | Returns the total number of slots in the array.
+Check for a value in an array | <pre>identifier.CONTAINS(value)</pre> | <pre>animals = ["Dog","Cow"]<br/>animals.CONTAINS("Cow")</pre> | This would return True
+Remove a value at a given index | <pre>identifier.REMOVE(index)</pre> | <pre>animals = ["Dog","Cow"]<br/>animals.REMOVE(0)</pre> | The array would be:<br/>`["","Cow"]`
 
 # 4.13 Lists
 
-<table>
-<thead>
-<tr>
-  <th style="width:20%">Concept / construct</th>
-  <th style="width:30%">Pseudocode</th>
-  <th style="width:30%">Example</th>
-  <th style="width:20%">Notes</th>
-  </tr>
-</thead>
-<tbody>
-<tr>
-  <td>Declaration without initialisation</td>
-  <td><code>LIST <em>identifier</em> = []<br><br>
-LIST <em>identifier</em> = [][]</code></td>
-  <td><code>LIST animals = []<br><br>
-LIST board = [][]</code></td>
-  <td>For lists with more dimensions (e.g. a 3D list), continue with the same syntax pattern.</td>
-</tr>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Declaration without initialisation | <pre>LIST _identifier_ = []<br/>LIST _identifier_ = [][]</pre> | <pre>LIST animals = []<br/>LIST board = [][] | For lists with more dimensions (e.g. a 3D list), continue with the same syntax pattern.
+Declaration with initialisation | <pre>LIST _identifier_ = [_item1_,_item2_]<br/> LIST _identifier_ = [<br/>    [_item1_,_item2_],<br/>    [_item3_,_item4_],<br/>    [_item5_,_item6_]<br/>]</pre> | <pre>LIST animals = ["Dog","Cow"]<br/>LIST board = [<br/>    ["a","b"],<br/>    ["c","d"],<br/>    ["e","f"]<br/>] |  
+Access an item | <pre>_identifier_[_index_]<br/>_identifier_[_index_,_index_]</pre> | <pre>animals[0]<br/>board[0,1]</pre> | Lists are zero _index_ed.
+Update an element | <pre>_identifier_[_index_] = item<br/>_identifier_[_index_,_index_] = item</pre> | <pre>animals[0] = "Sheep"<br/>board[0,1] = "pawn"</pre> |  
+Length of a list | <pre>LEN(_identifier_)</pre> | <pre>LEN(animals)</pre> | Returns the number of items stored in the list.
+Append an item to the end of a list | <pre>_identifier_.APPEND(_value_)</pre> | <pre>animals = ["Dog","Cow"]<br/>animals.APPEND("Horse")</pre> | The list would be:["Dog","Cow", "Horse"]
+Insert an item at a specified _index_ | <pre>_identifier_.INSERT(_index_, _value_)</pre> | <pre>animals = ["Dog","Cow"]<br/>animals.INSERT(1, "Duck")</pre> | The list would be:["Dog","Duck", "Cow"]
+Check for a _value_ in a list | <pre>_identifier_.CONTAINS(_value_)</pre> | <pre>animals = ["Dog","Cow"]<br/>animals.CONTAINS("Cow")</pre> | This would return True
+Remove a _value_ at a given _index_ | <pre>_identifier_.REMOVE(_index_)</pre> | <pre>animals = ["Dog","Cow"]<br/>animals.REMOVE(0)</pre> | The list would be:["Cow"]
+Pop the last item from the list | <pre>_identifier_.POP(_index_)</pre> | <pre>last_item = animals.POP()</pre> | Removes the last item and returns the popped _value_.
 
-<tr>
-  <td>Declaration with initialisation</td>
-  <td><code>LIST <em>identifier</em> = [<em>item1</em>,<em>item2</em>]<br><br>
-LIST <em>identifier</em> = [<br>
-&nbsp;&nbsp;[<em>item1</em>,<em>item2</em>],<br>
-&nbsp;&nbsp;[<em>item3</em>,<em>item4</em>],<br>
-&nbsp;&nbsp;[<em>item5</em>,<em>item6</em>]<br>
-]</code></td>
-  <td><code>LIST animals = ["Dog","Cow"]<br><br>
-LIST board = [<br>
-&nbsp;&nbsp;["a","b"], <br>
-&nbsp;&nbsp;["c","d"],<br>
-&nbsp;&nbsp;["e","f"]<br>
-]</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Access an item</td>
-  <td><code><em>identifier</em>[<em>index</em>]<br><br>
-<em>identifier</em>[<em>index</em>,<em>index</em>]</code></td>
-  <td><code>animals[0]<br><br>
-board[0,1]</code></td>
-  <td>Lists are zero indexed.</td>
-</tr>
-
-<tr>
-  <td>Update an element</td>
-  <td><code><em>identifier</em>[<em>index</em>] = <em>item</em><br><br>
-<em>identifier</em>[<em>index</em>,<em>index</em>] = <em>item</em></code></td>
-  <td><code>animals[0] = "Sheep"<br><br>
-board[0,1] = "pawn"</code></td>
-<td></td>
-</tr>
-
-<tr>
-  <td>Length of a list</td>
-  <td><code>LEN(<em>identifier</em>)</code></td>
-  <td><code>LEN(animals)</code></td>
-<td>Returns the number of items stored in the list.</td>
-</tr>
-
-<tr>
-  <td>Append an item to the end of a list</td>
-  <td><code><em>identifier</em>.APPEND(<em>value</em>)</code></td>
-  <td>
-    <code>animals = ["Dog","Cow"]<br><br>
-    animals.APPEND("Horse")</code>
-  </td>
-  <td>The list would be:<br>
-    <code>["Dog","Cow", "Horse"]</code></td>
-</tr>
-
-<tr>
-  <td>Insert an item at a specified index</td>
-  <td><code><em>identifier</em>.INSERT(<em>index</em>, <em>value</em>)</code></td>
-  <td>
-    <code>animals = ["Dog","Cow"]<br><br>
-    animals.INSERT(1, "Duck")</code>
-  </td>
-  <td>The list would be:<br>
-    <code>["Dog","Duck", "Cow"]</code></td>
-</tr>
-
-<tr>
-  <td>Check for a value in a list</td>
-  <td><code><em>identifier</em>.CONTAINS(<em>value</em>)</code></td>
-  <td>
-    <code>animals = ["Dog","Cow"]<br><br>
-    animals.CONTAINS("Cow")</code>
-  </td>
-<td>This would return <code>True</code></td>
-</tr>
-
-<tr>
-  <td>Remove a value at a given index</td>
-  <td><code><em>identifier</em>.REMOVE(<em>index</em>)</code></td>
-  <td>
-    <code>animals = ["Dog","Cow"]<br><br>
-    animals.REMOVE(0)</code>
-  </td>
-  <td>The list would be:<br>
-    <code>["Cow"]</code></td>
-</tr>
-
-<tr>
-  <td>Pop the last item from the list</td>
-  <td><code><em>identifier</em>.POP(<em>index</em>)</code></td>
-  <td>
-    <code>last_item = animals.POP()</code>
-  </td>
-  <td>Removes the last item and returns the popped value.</td>
-</tr>
-</tbody>
-</table>
 
 # 4.14 Dictionaries
 
-<table>
-<thead>
-<tr>
-  <th style="width:20%">Concept / construct</th>
-  <th style="width:30%">Pseudocode</th>
-  <th style="width:30%">Example</th>
-  <th style="width:20%">Notes</th>
-  </tr>
-</thead>
-<tbody>
-<tr>
-  <td>Declaration without initialisation</td>
-  <td><code>DICTIONARY <em>identifier</em> = {}</td>
-  <td><code>DICTIONARY months = {}</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Declaration with initialisation</td>
-  <td><code>DICTIONARY <em>identifier</em> = {<em>key1</em> : <em>value1</em>, <em>key2</em> : <em>value2</em>, <em>key3</em> : <em>value3</em>}</code></td>
-  <td><code>DICTIONARY months = {"January" : 31, <br>"February" : 28, <br>"March" : 31, <br>"April" : 30}</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Retrieve a value associated with a key</td>
-  <td><code><em>identifier</em>[<em>key</em>]</code></td>
-  <td><code>days_in_march = months["March"]</code></td>
-  <td>This will return the value 31 from the key "March".</td>
-</tr>
-
-<tr>
-  <td>Update a value associated with a key</td>
-  <td><code><em>identifier</em>[<em>key</em>] = <em>value</em></code></td>
-  <td><code>months["February"] = 29</code></td>
-<td></td>
-</tr>
-
-<tr>
-  <td>Insert a new key-value pair</td>
-  <td><code><em>identifier</em>[<em>key</em>] = <em>value</em></code></td>
-  <td><code>months["May"] = 31</code></td>
-<td></td>
-</tr>
-
-<tr>
-  <td>Length of a dictionary</td>
-  <td><code>LEN(<em>identifier</em>)</code></td>
-  <td><code>LEN(months)</code></td>
-<td>Returns the number of key-value pairs stored in the dictionary.</td>
-</tr>
-
-<tr>
-  <td>Check that a key exists in a dictionary</td>
-  <td><code><em>identifier</em>.CONTAINS(<em>key</em>)</code></td>
-  <td>
-    <code>months.CONTAINS("January")</code>
-  </td>
-<td>This would return <code>True</code></td>
-</tr>
-
-<tr>
-  <td>Remove a key-value pair</td>
-  <td><code><em>identifier</em>.REMOVE(<em>key</em>)</code></td>
-  <td><code>months.REMOVE("April")</code></td>
-  <td>Removes the key and associated value.</td>
-</tr>
-</tbody>
-</table>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Declaration without initialisation | <pre>DICTIONARY _identifier_ = {}</pre> | <pre>DICTIONARY months = {}</pre> |  
+Declaration with initialisation | <pre>DICTIONARY _identifier_ = {<br/>    key1 : value1,<br/>    key2 : value2,<br/>    key3 : value3<br/>}</pre> | <pre>DICTIONARY months = {<br/>    "January" : 31,<br/>    "February" : 28,<br/>    "March" : 31,<br/>    "April" : 30<br/>}</pre> |  
+Retrieve a value associated with a key | <pre>_identifier__[key]_</pre> | <pre>days_in_march = months["March"]</pre> | This will return the value 31 from the key "March".
+Update a value associated with a key | <pre>_identifier__[key]_ = value</pre> | <pre>months["February"] = 29</pre> |  
+Insert a new key-value pair | <pre>_identifier__[key]_ = value</pre> | <pre>months["May"] = 31</pre> |  
+Length of a dictionary | <pre>LEN(_identifier_)</pre> | <pre>LEN(months)</pre> | Returns the number of key-value pairs stored in the dictionary.
+Check that a key exists in a dictionary | <pre>_identifier_.CONTAINS_(key)_</pre> | <pre>months.CONTAINS("January")</pre> | This would return True
+Remove a key-value pair | <pre>_identifier_.REMOVE_(key)_</pre> | <pre>months.REMOVE("April")</pre> | Removes the key and associated value.
 
 # 4.15 Records
 
-<table>
-<thead>
-<tr>
-  <th style="width:20%">Concept / construct</th>
-  <th style="width:30%">Pseudocode</th>
-  <th style="width:30%">Example</th>
-  <th style="width:20%">Notes</th>
-  </tr>
-</thead>
-<tbody>
-<tr>
-  <td>Define record structure</td>
-  <td><code><em>RecordName</em> = RECORD<br>
-    &nbsp;&nbsp;<em>attribute: DataType</em> <br>
-ENDRECORD</code></td>
-  <td><code>PlayerRecord = RECORD<br>
-    &nbsp;&nbsp;id: Integer <br>
-    &nbsp;&nbsp;name: String<br>
-ENDRECORD</code>
-</td>
-  <td>Identifier for the name of the record will use PascalCase. Attribute identifiers should use snake_case.</td>
-</tr>
 
-<tr>
-  <td>Create an instance of a record</td>
-  <td><code><em>record_identifier = RecordName</em></code></td>
-  <td><code>player1 = PlayerRecord</code></td>
-  <td></td>
-</tr>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Define record structure | <pre>_RecordName_ = RECORD<br/>    _attribute_: _DataType_<br/>ENDRECORD</pre> | <pre>PlayerRecord = RECORD<br/>    id: Integer<br/>    name: String<br/>ENDRECORD</pre> | Identifier for the name of the record will use PascalCase. Attribute identifiers should use snake_case.
+Create an instance of a record | <pre>_record_identifier_ = RecordName | <pre>player1 = PlayerRecord</pre> |  
+Retrieve a value of an attribute | <pre>_record_identifier_._attribute_ | <pre>PRINT(player1.id)</pre> |  
+Set the value of an attribute | <pre>_record_identifier_._attribute_ = value | <pre>player1.id = 1</pre> |  
 
-<tr>
-  <td>Retrieve a value of an attribute</td>
-  <td><code><em>record_identifier.attribute</em></code></td>
-  <td><code>PRINT(player1.id)</code></td>
-  <td></td>
-</tr>
-
-<tr>
-  <td>Set the value of an attribute</td>
-  <td><code><em>record_identifier.attribute = value</em></code></td>
-  <td><code>player1.id = 1</code></td>
-  <td></td>
-</tr>
-</tbody>
-</table>
 
 # 4.16 Object-oriented programming
 
