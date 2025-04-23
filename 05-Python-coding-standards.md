@@ -61,7 +61,7 @@ The following code is from our Ada Computer Science content page on the [binary 
 
 The exemplar code in the [GitHub version](https://github.com/raspberrypilearning/ada-code-samples/tree/main/searching-algorithms/binary-search) also includes a `main()` procedure with test data and a call to `binary_search_recursive()`.
 
-```
+```python
 def binary_search_recursive(items, search_item, first, last):
     """A recursive binary search algorithm"""
 
@@ -100,7 +100,7 @@ def binary_search_recursive(items, search_item, first, last):
 
 * When `if __name__ == "__main__":` is used, this comment should always be added immediately before the statement:
 
-```
+```python
 # This code will run if this file is executed directly
 # i.e. not called by another program
 if __name__ == "__main__":
@@ -109,7 +109,7 @@ if __name__ == "__main__":
 
 ## Comment for top of GitHub file
 
-```
+```python
 # Raspberry Pi Foundation
 # Developed as part of Ada Computer Science
 # 
