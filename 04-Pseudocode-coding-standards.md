@@ -211,219 +211,32 @@ Set the value of an attribute | <pre>_record_identifier_._attribute_ = value | <
 
 # 4.16 Object-oriented programming
 
-<table>
-<thead>
-<tr>
-<th style="width:20%">Concept / construct</th>
-<th style="width:30%">Pseudocode</th>
-<th style="width:30%">Example</th>
-<th style="width:20%">Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-	<td>Define a class</td>
-	<td><code>CLASS <em>identifier</em><br>
-   &nbsp;&nbsp;<em>attributes</em><br>
-   &nbsp;&nbsp;<em>methods</em><br>
-	ENDCLASS</code></td>
-	<td><code>CLASS Staff<br>
-   &nbsp;&nbsp;<em>attributes</em><br>
-   &nbsp;&nbsp;<em>methods</em><br>
-	ENDCLASS</code></td>
-    <td>Identifier names must begin with a capital. Identifier names comprising more than one word use PascalCase, eg MotorBoat.</td>
-</tr>
-
-<tr>
-	<td>Access modifiers</td>
-	<td><code>PUBLIC<br>
-	PRIVATE<br>
-	PROTECTED
-	</code></td>
-	<td><code>PRIVATE name: String<br><br>
-	PROTECTED room_num: Integer<br><br>
-	PUBLIC FUNCTION get_name()<br>
-	&nbsp;&nbsp;RETURN name<br>
-	ENDFUNCTION</code></td>
-    <td>An attribute or method can be public (accessible outside of the class), private (accessible within the class), or protected (accessible by a subclass).</td>
-</tr>
-
-<tr>
-	<td>Define an attribute</td>
-	<td><code><em>access identifier: data_type</em></code></td>
-	<td><code>PRIVATE name: String<br><br>
-	PRIVATE employed: Boolean</code></td>
-    <td>Attributes are usually private so that they cannot be accessed directly from outside the class.</td>
-</tr>
-
-<tr>
-	<td>Constructor method</td>
-	<td><code>PUBLIC PROCEDURE <em>ClassName</em>(<em>parameters</em>)<br>
-   &nbsp;&nbsp;...<br>
-ENDPROCEDURE</code></td>
-	<td><code>PUBLIC PROCEDURE Staff(given_name)<br>
-    &nbsp;&nbsp;name = given_name<br>
-    &nbsp;&nbsp;employed = True<br>
-ENDPROCEDURE</code></td>
-    <td><b>Constructor identifier</b> is the same as the <b>Class identifier</b> (and capitalisation is the same).</td>
-</tr>
-
-<tr>
-	<td>Instantiation</td>
-	<td><code><em>instance_name</em> = NEW <em>ClassName</em>(<em>parameters</em>)</code></td>
-	<td><code>ray = NEW Staff("Ray Gauld")</code></td>
-    <td>Use the NEW keyword followed by the class identifier.</td>
-</tr>
-
-<tr>
-	<td>Define a method</td>
-	<td><code><em>access</em> PROCEDURE <em>identifier</em>(<em>parameters</em>)<br>
-   &nbsp;&nbsp;...<br>
-    ENDPROCEDURE</code></td>
-	<td><code>PUBLIC PROCEDURE set_employed(is_employed)<br>
-    &nbsp;&nbsp;employed = is_employed<br>
-	ENDPROCEDURE</code></td>
-    <td>The same as defining a procedure or function but starting with the access modifier.</td>
-</tr>
-
-<tr>
-	<td>Call a method</td>
-	<td><code><em>instance_name</em>.<em>method_name</em>(<em>parameters</em>)</code></td>
-	<td><code>ray.set_employed(False)</code></td>
-    <td>Use dot notation to call a method of an object.</td>
-</tr>
-
-<tr>
-	<td>Access a public or protected attribute</td>
-	<td><code><em>instance_name.attribute_name</em></code></td>
-	<td><code>PRINT(ray.room_num)</code></td>
-    <td>Usually you would use a getter or setter method to access an attribute from another class.</td>
-</tr>
-
-<tr>
-	<td>Creating a subclass</td>
-	<td><code>CLASS <em>identifier</em> EXTENDS <em>identifier</em><br>
-   &nbsp;&nbsp;<em>attributes</em><br>
-   &nbsp;&nbsp;<em>methods</em><br>
-ENDCLASS</code></td>
-	<td><code>CLASS Technician EXTENDS Staff<br>
-   &nbsp;&nbsp;<em>attributes</em><br>
-   &nbsp;&nbsp;<em>methods</em><br>
-ENDCLASS</code></td>
-    <td>The identifier of the parent class is specified after the EXTENDS keyword.</td>
-</tr>
-
-<tr>
-	<td>Calling constructor of superclass</td>
-	<td><code>SUPER(<em>parameters</em>)<br><br>
-    E.g.<br>
-	PUBLIC PROCEDURE <em>ClassName</em>(<em>parameters</em>)<br>
-   &nbsp;&nbsp;SUPER(<em>parameters</em>)<br>
-	ENDPROCEDURE</code></td>
-	<td><code>SUPER(given_name)<br><br>
-    E.g.<br>
-	PUBLIC PROCEDURE Technician(given_name, has_lab_access)<br>
-  	&nbsp;&nbsp;SUPER(given_name)<br>
-  	&nbsp;&nbsp;lab_access = has_lab_access<br>
-	ENDPROCEDURE</code></td>
-    <td>Calls the constructor of the parent class from within the constructor. Parameters are those required by the superclass.</td>
-</tr>
-</tbody>
-</table>
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Define a class | <pre>CLASS _identifier_<br/>    _attributes_<br/>    _methods_<br/>ENDCLASS</pre> | needs example | Identifier names must begin with a capital. Identifier names comprising more than one word use PascalCase, eg MotorBoat.
+Access modifiers | <pre>PUBLIC<br/>PRIVATE<br/>PROTECTED</pre> | <pre>PRIVATE name: String<br/>PROTECTED room_num: Integer<br/>PUBLIC FUNCTION get_name()<br/>RETURN name<br/>ENDFUNCTION</pre> | An attribute or method can be public (accessible outside of the class), private (accessible within the class), or protected (accessible by a subclass).
+Define an attribute | <pre>access _identifier_: _data_type_</pre> | <pre>PRIVATE name: String<br/>PRIVATE employed: Boolean</pre> | Attributes are usually private so that they cannot be accessed directly from outside the class.
+Constructor method | <pre>PUBLIC PROCEDURE _ClassName_(_parameters_)<br/>    _statements_<br/>ENDPROCEDURE</pre> | <pre>PUBLIC PROCEDURE Staff(given_name)<br/>    name = given_name<br/>    employed = True<br/>ENDPROCEDURE</pre> | Constructor identifier is the same as the Class identifier (and capitalisation is the same).
+Instantiation | <pre>instance_name = NEW _ClassName_(_parameters_)</pre> | <pre>ray = NEW Staff("Ray Gauld")</pre> | Use the NEW keyword followed by the class identifier.
+Define a method | <pre>access PROCEDURE _identifier_(_parameters_)<br/>    _statements_<br/>ENDPROCEDURE</pre> | <pre>PUBLIC PROCEDURE set_employed(is_employed)<br/>    employed = is_employed<br/>ENNDPROCEDURE</pre> | The same as defining a procedure or function but starting with the access modifier.
+Call a method | <pre>_instance_name_._method_name_(_parameters_)</pre> | <pre>ray.set_employed(False)</pre> | Use dot notation to call a method of an object.
+Access a public or protected attribute | <pre>_instance_name_._attribute_name_ | <pre>PRINT(ray.room_num)</pre> | Usually you would use a getter or setter method to access an attribute from another class.
+Creating a subclass | <pre>CLASS _identifier_ EXTENDS _identifier_<br/>    _attributes_<br/>    methods<br/>ENDCLASS</pre> | <pre>CLASS Technician EXTENDS Staff<br/>    attributes<br/>    methods<br/>ENDCLASS</pre> | The identifier of the parent class is specified after the EXTENDS keyword.
+Calling constructor of superclass | <pre>PUBLIC PROCEDURE _ClassName_(_parameters_)<br/>    SUPER(_parameters_)<br/>ENDPROCEDURE</pre> | <pre>PUBLIC PROCEDURE Technician(given_name, has_lab_access)<br/>   	SUPER(given_name)<br/>   	lab_access = has_lab_access<br/>ENDPROCEDURE</pre> | Calls the constructor of the parent class from within the constructor. Parameters are those required by the superclass.
 
 # 4.17 Other
 
 ## ASCII character conversion
 
-<table>
-<thead>
-<tr>
-  <th style="width:20%">Concept / construct</th>
-  <th style="width:30%">Pseudocode</th>
-  <th style="width:30%">Example</th>
-  <th style="width:20%">Notes</th>
-  </tr>
-</thead>
-<tbody>
-<tr>
-  <td>Char to ASCII</td>
-  <td><code>ASC(<em>char</em>)</code></td>
-  <td><code>ASC("A")</code></td>
-  <td>Returns 65</td>
-</tr>
 
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Char to ASCII | <pre>ASC(_char_)</pre> | `ASC("A")` | Returns 65
+ASCII to char | <pre>CHR(_ascii_code_)</pre> | 'CHR(101)' | Returns "e"
 
-<tr>
-  <td>ASCII to char</td>
-  <td><code>CHR(<em>ascii_code</em>)</code></td>
-  <td><code>CHR(101)</code></td>
-  <td>Returns "e"</td>
-</tr>
-
-</tbody>
-</table>
 
 ## Random numbers
 
-<table>
-<thead>
-<tr>
-  <th style="width:20%">Concept / construct</th>
-  <th style="width:30%">Pseudocode</th>
-  <th style="width:30%">Example</th>
-  <th style="width:20%">Notes</th>
-  </tr>
-</thead>
-<tbody>
-<tr>
-  <td>Random integer within a range</td>
-  <td><code>RANDOM_INT(<em>low, high</em>)</code></td>
-  <td><code>RANDOM_INT(1,100)</code></td>
-  <td>Generates a random integer between 1 and 100 inclusive</td>
-</tr>
-</tbody>
-
-
-</table>
-
-# Exemplar code on Ada CS
-
-The following pseudocode is from our Ada Computer Science content page on the [binary search algorithm (recursive)](https://adacomputerscience.org/concepts/search_binary?topic=searching#algorithm_recursive), which includes a detailed explanation of the algorithm.
-
-```
-FUNCTION binary_search_recursive(items, search_item, first, last)
-
-    // Base case for recursion: The recursion will stop when the
-    // index of the first item is greater than the index of last
-    IF first > last THEN
-        RETURN -1 // Return -1 if the search item is not found
-
-    // Recursively call the function
-    ELSE
-        // Find the midpoint position (in the middle of the range)
-        midpoint = (first + last) DIV 2
-
-        // Compare the item at the midpoint to the search item
-        IF items[midpoint] = search_item THEN
-            // If the item has been found, return the midpoint position
-            RETURN midpoint
-
-        // Check if the item at the midpoint is less than the search item
-        ELSEIF search_item > items[midpoint] THEN
-            // Focus on the items after the midpoint
-            first = midpoint + 1
-            RETURN binary_search(items, search_item, first, last)
-
-        // Otherwise the item at the midpoint is greater than the search item
-        ELSE
-            // Focus on the items before the midpoint
-            last = midpoint - 1
-            RETURN binary_search(items, search_item, first, last)
-        ENDIF
-    ENDIF
-ENDFUNCTION
-```
-
-# Pseudocode conventions
-
-We have published a full set of [pseudocode conventions](https://adacomputerscience.org/concepts/ada_pseudocode) which are used throughout the Ada Computer Science platform.
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Random integer within a range | <pre>RANDOM_INT(_low_, _high_)</pre> | `RANDOM_INT(1,100)` | Generates a random integer between 1 and 100 inclusive
