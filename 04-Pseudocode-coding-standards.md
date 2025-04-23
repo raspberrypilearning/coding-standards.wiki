@@ -149,6 +149,17 @@ Detect EOF | <pre>file_handle.END_OF_FILE()</pre> | <pre>my_file.END_OF_FILE()</
 
 # 4.11 Subroutines
 
+Concept / construct | Pseudocode | Example | Notes
+-- | -- | -- | --
+Function | <pre>FUNCTION _identifier_(_parameters_)<br/>    _statements_<br/>ENDFUNCTION</pre> | <pre>FUNCTION add_numbers(a, b)<br/>    c = a + b<br/>    RETURN c<br/>ENDFUNCTION</pre> | A function will always return a value. Function names will be in lower case with words linked by underscores.
+Procedure | <pre>PROCEDURE _identifier_(_parameters_)<br/>    _statements_<br/>ENDPROCEDURE</pre> | <pre>PROCEDURE multiply_numbers(a, b)<br/>    c = a * b<br/>    PRINT(c)<br/>ENDPROCEDURE</pre> | A procedure will **not** return a value. Procedure names will be in lower case with words linked by underscores.
+Call a subroutine | <pre>_identifier_(_parameters_)</pre> | <pre>multiply_numbers(2, 3)</pre> |  
+Call a function and store the return value | <pre>return_value = _identifier_(_parameters_)</pre> | <pre>total = add_numbers(3, 4)</pre> | Assumes a single return value (a tuple will be specified where multiple values need to be returned).
+Explicitly passing parameters by value / by reference | <pre>PROCEDURE identifier(x:BYVAL, y:BYREF)<br/>    _statements_<br/>ENDPROCEDURE</pre> | <pre>PROCEDURE find(item:BYVAL, mylist:BYREF)<br/>    PRINT(item)<br/>    PRINT(mylist)<br/>ENDPROCEDURE</pre> | Unless explicitly stated, simple variables are assumed to be passed by value; arrays and objects are assumed to be passed by reference.
+
+
+
+
 <table>
 <thead>
 <tr>
