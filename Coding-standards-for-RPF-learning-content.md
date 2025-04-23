@@ -1,4 +1,4 @@
-# Coding standards for RPF learning content
+
 
 These standards outline what we (RPF learning team) consider best practice when writing code for young people who are learning to program. They focus on consistency and clarity for learners, reducing cognitive load and avoiding approaches that may lead to misconceptions.
 
