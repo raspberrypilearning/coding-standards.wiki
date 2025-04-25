@@ -8,5 +8,5 @@ All updates to standards should be proposed to and agreed by the Learning Leader
 | Date  | Change (most recent at top)  |
 |---|---|
 | 11/04/25 | Added section for Scratch standards |
-| 11/04/25 | Migrated Existing ADA code standards |
+| 11/04/25 | Migrated Existing Ada CS code standards |
 
