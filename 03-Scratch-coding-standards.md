@@ -23,7 +23,7 @@
   ![scratch block with comment attached](https://github.com/raspberrypilearning/coding-standards/blob/master/images/move_comment.png)
 
 # 3.5. Event Handling
-- **Single Event Listener:** Prefer using one ![when green flag clicked](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFD966&textColor=%23000000&fontFamily=roboto&width=161&height=14&text=when%20green%20flag%20clicked) block per sprite to initiate actions. Manage multiple behaviours within this script using control blocks.
+- **Single Event Listener:** Prefer using one ![when green flag clicked](https://github.com/raspberrypilearning/coding-standards/blob/master/images/scratch_green_flag_click.png) block per sprite to initiate actions. Manage multiple behaviours within this script using control blocks.
 - **Broadcasting Messages:** Utilise broadcasts to communicate clearly between sprites. Name broadcasts meaningfully.
 
 # 3.6 Control Structures
