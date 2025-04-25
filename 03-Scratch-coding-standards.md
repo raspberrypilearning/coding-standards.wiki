@@ -27,7 +27,7 @@
 - **Broadcasting Messages:** Utilise broadcasts to communicate clearly between sprites. Name broadcasts meaningfully.
 
 # 3.6 Control Structures
-- **Loops:** Use ![repeat](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFBE4C&textColor=%23000000&fontFamily=roboto&width=42&height=14&text=repeat) or ![forever](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFBE4C&textColor=%23000000&fontFamily=roboto&width=49&height=14&text=forever) loops appropriately. Ensure loops have clear exit conditions to prevent infinite loops unintentionally.
+- **Loops:** Use ![repeat](https://github.com/raspberrypilearning/coding-standards/blob/master/images/scratch_repeat.png) or ![forever](https://github.com/raspberrypilearning/coding-standards/blob/master/images/scratch_forever.png) loops appropriately. Ensure loops have clear exit conditions to prevent infinite loops unintentionally.
 - **Conditional Statements:** Use ![if](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFBE4C&textColor=%23000000&fontFamily=roboto&width=14&height=14&text=if) and ![if-else](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFBE4C&textColor=%23000000&fontFamily=roboto&width=49&height=14&text=if-else) blocks for clear and simple decision-making logic.
 
 # 3.7 Motion and Positioning
