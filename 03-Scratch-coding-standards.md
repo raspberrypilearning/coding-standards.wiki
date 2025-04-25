@@ -28,7 +28,7 @@
 
 # 3.6 Control Structures
 - **Loops:** Use ![repeat](https://github.com/raspberrypilearning/coding-standards/blob/master/images/scratch_repeat.png) or ![forever](https://github.com/raspberrypilearning/coding-standards/blob/master/images/scratch_forever.png) loops appropriately. Ensure loops have clear exit conditions to prevent infinite loops unintentionally.
-- **Conditional Statements:** Use ![if](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFBE4C&textColor=%23000000&fontFamily=roboto&width=14&height=14&text=if) and ![if-else](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%23FFBE4C&textColor=%23000000&fontFamily=roboto&width=49&height=14&text=if-else) blocks for clear and simple decision-making logic.
+- **Conditional Statements:** Use ![if](https://github.com/raspberrypilearning/coding-standards/blob/master/images/scratch_if.png) and ![if-else](https://github.com/raspberrypilearning/coding-standards/blob/master/images/scratch_elseif.png) blocks for clear and simple decision-making logic.
 
 # 3.7 Motion and Positioning
 - **Coordinate System:** Be mindful of Scratch’s coordinate system, where ![0, 0](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=28&height=14&text=0%2C%200) is the centre. Clearly position sprites using ![x](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=7&height=14&text=x) and ![y](https://images.placeholders.dev/?dy=5&fontSize=14&fontWeight=400&bgColor=%2380B5FF&textColor=%23000000&fontFamily=roboto&width=7&height=14&text=y) coordinates.
