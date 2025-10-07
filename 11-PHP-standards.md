@@ -1,6 +1,5 @@
-# 11 PHP coding standards
-
-## 11.1 Naming conventions
+DRAFT
+# 11.1 Naming conventions
 
 | Guidance | Example |
 |---|---:|
@@ -17,7 +16,7 @@ Follow PSR-12 style guidance for general language conventions.
 
 ---
 
-## 11.2 Spaces
+# 11.2 Spaces
 
 * Single space after commas.
 * Single space around binary operators (`=`, `+`, `-`, `.`).
@@ -28,7 +27,7 @@ Follow PSR-12 style guidance for general language conventions.
 
 ---
 
-## 11.3 Brackets
+# 11.3 Brackets
 
 * Opening brace goes on the same line as the construct with a space before it:  
   `function foo(array $a) {`
@@ -37,7 +36,7 @@ Follow PSR-12 style guidance for general language conventions.
 
 ---
 
-## 11.4 Comments
+# 11.4 Comments
 
 * Use `//` for single-line comments above a function or important block.  
   **Format:** space after `//`, capital letter at start, **no full stop**.  
@@ -48,7 +47,7 @@ Follow PSR-12 style guidance for general language conventions.
 
 ---
 
-## 11.5 String formatting
+# 11.5 String formatting
 
 Example:
 
@@ -60,14 +59,12 @@ Prefer single quotes unless interpolation or escape sequences are required.
 
 ---
 
-## 11.6 Exemplar code
+# 11.6 Exemplar code
 
 The following exemplar shows consistent style and structure for learners.
 
 ```php
 <?php
-declare(strict_types=1);
-
 /*
 Raspberry Pi Foundation
 Developed as part of Ada Computer Science
@@ -114,16 +111,8 @@ if (php_sapi_name() === 'cli' && basename(__FILE__) === basename($_SERVER['SCRIP
 }
 ```
 
----
 
-## 11.7 Entry point
-
-* PHP scripts do not require a `main` method, but for consistency in examples use a `main()` function and call it at the bottom of the file.
-* Include a short `//` comment immediately above the `main` invocation describing the script’s entry behaviour.
-
----
-
-## 11.8 Comment for top of GitHub file
+# 11.7 Comment for top of GitHub file
 
 Place a short block comment near the top (after `<?php`) explaining:
 
@@ -131,12 +120,5 @@ Place a short block comment near the top (after `<?php`) explaining:
 * License (for example, `CC BY-NC-SA 4.0`).
 * How to copy and run the example locally (for example, steps to save and `php filename.php`).
 
----
-
-## 11.9 Namespaces and autoloading
-
-* Use namespaces and PSR-4 autoloading for multi-file projects.
-* Avoid global classes or functions.
-* Keep class and file names consistent to support autoloading.
 
 ---
