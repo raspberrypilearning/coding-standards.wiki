@@ -25,6 +25,8 @@ These standards outline what we (RPF learning team) consider best practice when 
 
 - [[SQL| 10 SQL standards]]
 
+- [[PHP| 11 PHP standards]]
+
 ---
 
 These standards were last reviewed in March 2025.
