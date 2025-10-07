@@ -1,18 +1,19 @@
 DRAFT
 # 11.1 Naming conventions
 
-| Guidance | Example |
-|---|---:|
-| File names | `sensor-reader.php` |
-| Classes | PascalCase `TemperatureSensor` |
-| Methods | camelCase `readValue()` |
-| Parameters | camelCase `$totalPay` |
-| Variables | camelCase `$totalPay` |
-| Constants | `UPPER_CASE_WITH_UNDERSCORES` |
-| Namespaces | `PiProject\Sensors` (PSR-4) |
-| Strings | Prefer single quotes where interpolation is not required `'Hello'` |
 
-Follow PSR-12 style guidance for general language conventions.
+|  | Guidance | Example |
+|-- | -- | -- |
+| File names | Use dash to separate words| `sensor-reader.php` |
+| Classes | PascalCase | `TemperatureSensor` |
+| Methods | camelCase | `readValue()` |
+| Parameters | camelCase | `$totalPay` |
+| Variables | camelCase | `$totalPay` |
+| Constants | Capitalise | `UPPER_CASE_WITH_UNDERSCORES` |
+| Namespaces | PascalCase| `PiProject\Sensors` (PSR-4) |
+| Strings | Prefer single quotes where interpolation is not required | `'Hello'` |
+
+Follow [PSR-12 style guidance](https://www.php-fig.org/psr/psr-12/) for general language conventions.
 
 ---
 
