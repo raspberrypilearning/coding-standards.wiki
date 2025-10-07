@@ -30,4 +30,4 @@ These standards outline what we (RPF learning team) consider best practice when 
 ---
 
 These standards were last reviewed in March 2025.
-To suggest additions / improvments please edit, commit changes and create a new branch & pull request
+To suggest additions / improvements please edit, commit changes and create a new branch & pull request
